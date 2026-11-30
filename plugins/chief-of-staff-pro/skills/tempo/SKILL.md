@@ -5,7 +5,7 @@ description: 'Relax-module van Chief of Staff...and stuff: bewaakt je tempo vanu
 
 # Tempo (Relax)
 
-*Chief of Staff...and stuff · Relax.* Versie 0.5, 24 november 2026. Relax heette eerder Pro. De technische naam van de plug-in is nog `chief-of-staff-pro`.
+*Chief of Staff...and stuff · Relax.* Versie 0.6.0, 30 november 2026. Relax heette eerder Pro. De technische naam van de plug-in is nog `chief-of-staff-pro`.
 
 Een natuurlijk tempo. Je bewaakt het vanuit de agenda. Je meet geen stress, stelt geen diagnose en slaat niets op over hoe het met de gebruiker gaat.
 
@@ -27,12 +27,12 @@ Alleen als de dag er reden voor geeft:
 
 - meer dan 5 uur afspraken;
 - drie of meer afspraken direct achter elkaar, zonder de ruimte uit het blok Agenda;
-- geen vrij blok van 30 minuten tussen 11:30 en 14:00;
+- geen vrij blok van 30 minuten tussen 11:30 en 14:00 (een vaste vrije tijd achter Hard telt hier wel als vrij);
 - een eigen blok uit Flexibel dat door werk is overschreven.
 
 Vorm, onder de lijn: `**Tempo:** [wat je ziet, één zin]. Voorstel: [één vrij blok, of iets om te verschuiven].`
 
-Het blijft een voorstel. In een geplande run plan je niets. Staat er vandaag al een agendavoorstel in de briefing, laat dan het Voorstel weg. Niets te melden: geen regel.
+Een voorgesteld vrij blok valt nooit in een vast ritme achter Hard, ook als de agenda daar leeg is (zie Leeg is niet vrij in `agenda.md` van de basis). Het blijft een voorstel. In een geplande run plan je niets. Staat er vandaag al een agendavoorstel in de briefing, laat dan het Voorstel weg. Niets te melden: geen regel.
 
 ## In de weekreview: één regel
 

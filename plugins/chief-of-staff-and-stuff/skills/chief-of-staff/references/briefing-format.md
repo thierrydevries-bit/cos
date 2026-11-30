@@ -32,6 +32,7 @@ Eén scherm, hooguit ongeveer 220 woorden.
 
 ```
 **[Dag datum]**. [Eén zin over de dag: hoeveel afspraken, waar de ruimte zit.]
+[Eén regel "Nieuw sinds [dag]: [regel]", alleen in de eerste briefing na een goedgekeurde regel. Zie `leren.md`.]
 
 **1. [Punt in hooguit 8 woorden]**
 [Waarom vandaag, in één zin.] [Wat klaarstaat: "Concept staat in je mail" of "Voorbereiding hieronder".] [bron]
@@ -57,6 +58,7 @@ Eén scherm, hooguit ongeveer 220 woorden.
 [Eén regel "Restant", alleen in de eerste vier weken na het inrichten en hooguit één keer per week. Zie `restant.md`.]
 [Eén regel met Relax, alleen tijdens de onboarding: "De stap van vandaag", volgens de skill chief-of-staff-pro:onboarding. Zie Uitbreiding Relax in SKILL.md.]
 [Eén regel als er nieuwe dingen verhelderd zijn: "Genoteerd en verhelderd: N. M voorstellen hieronder. Nog K in te delen." Hooguit drie voorstellen (naar de parkeerplaats, laten vallen, nieuw project), onder de lijn, elk op één regel.]
+[Als laatste regel, alleen in de eerste tien ochtendbriefings na de proefbriefing: "Klopt dit? a) ja b) een punt hoort er niet in (zeg b1, b2 of b3) c) ik mis iets". Zie Feedback in het begin in `leren.md`.]
 ```
 
 Regels voor de schermtekst:
@@ -71,6 +73,7 @@ Regels voor de schermtekst:
 - Concepten die niet in het mailprogramma konden, komen ook onder de lijn.
 - Tekst die de gebruiker zelf moet kopiëren en plakken (een appje, een LinkedIn-bericht, een mail die niet als concept klaarstaat) staat altijd in een codeblok, met links volledig ingevuld.
 - Op maandag mag de openingszin over de hele week gaan.
+- De regels "Nieuw sinds" en "Klopt dit?" tellen niet mee voor de 220 woorden en niet voor het maximum van drie plus twee punten.
 - **Toon.** Staat er een stijl bij Toon in de Instellingen, dan mag de schermtekst daarvoor afwijken van de regels hierboven. Rustig en warm: één openingsregel van hooguit tien woorden, voor de zin over de dag. Met een vraag erbij: een belangrijk punt mag eindigen op één vraag, met de bron ervoor. Staccato en Bondig met waarom passen in het format. De 220 woorden, de bron per punt en het maximum van drie en twee blijven gelden. Zie Toon in `kennismaking.md`.
 
 ## Controle

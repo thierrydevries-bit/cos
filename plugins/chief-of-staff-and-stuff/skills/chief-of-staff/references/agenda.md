@@ -6,7 +6,9 @@ Het doel is rust. Verschuift er iets, dan denk jij mee en stel je voor wat er me
 
 De regels staan in de Spelregels, in het blok Agenda:
 
-- **Hard:** afspraken die nooit vanzelf schuiven. Standaard: alles met anderen erin. Een vast ritme achter Hard ("vast: woensdagmiddag vrij in even weken") telt ook als hard: plan daar niets in, ook geen eigen blok.
+- **Hard:** afspraken die nooit vanzelf schuiven. Standaard: alles met anderen erin. Een vast ritme achter Hard ("vast: woensdagmiddag vrij in even weken", "vast: doordeweeks 19:00 tot 21:00 vrij") telt ook als hard: plan daar niets in, ook geen eigen blok.
+- **Leeg is niet vrij.** Een vast ritme staat vaak niet in de agenda. Een lege plek binnen een vast ritme telt nooit als ruimte, als vrij blok of als plek voor een voorstel: niet in de briefing, niet in de weekreview, niet voor een challenge en niet voor Tempo. Zet nooit een blok om zo'n tijd te markeren. Voor de signalen over rust (Tempo, Fit & mindful) telt een vaste vrije tijd wel als pauze.
+- **"Daar plan je nooit iets".** Zegt de gebruiker dat over een tijd, vraag dan één keer: "Zal ik [dag en tijd] vastzetten als vrij?" Na een ja zet je de regel achter Hard (`vast: [dagen en tijden] vrij`), zonder reden, ook als de gebruiker die noemt. Zeg in één regel wat er staat. In de lichte opzet geef je de regel als tekst om zelf in de opdracht van de geplande taken te plakken.
 - **Flexibel:** eigen blokken die mogen schuiven, bij naam. Standaard: blokken met woorden als werkblok, focus, focustijd, deep work, sport, wandelen, admin.
 - **Ruimte:** minuten tussen afspraken. Standaard 15.
 - **Reistijd** hoort bij de afspraak. De ruimte komt erbovenop.

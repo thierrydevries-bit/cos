@@ -65,7 +65,7 @@ Na de startserie zijn blok 1 en blok 4 klaar. Blok 2 en blok 3 hebben een begin 
 - Vaste ritmes die je agenda bepalen (zie Vaste ritmes hieronder).
 - Open, om in te spreken: "Over drie weken is het gelukt als ..." Dit is de enige open vraag van het profiel.
 
-**Vaste ritmes.** Vrijwillig. Zeg eerst in één zin waarom: "Wie om de week de kinderen heeft, plant anders. Ik zet alleen het ritme in je profiel, nooit de reden." Stel dan één klikvraag: "Zijn er vaste ritmes die je agenda bepalen?" Opties: haal- en brengdagen, om de week de kinderen, zorg voor iemand, vaste sport of club, geen, sla over. Meer antwoorden mag. Vraag daarna alleen welke dagen of tijden. Is het om de week, vraag dan welke week: even of oneven.
+**Vaste ritmes.** Vrijwillig. Zeg eerst in één zin waarom: "Wie om de week de kinderen heeft, plant anders. Ik zet alleen het ritme in je profiel, nooit de reden." Stel dan één klikvraag: "Zijn er vaste ritmes die je agenda bepalen?" Opties: haal- en brengdagen, om de week de kinderen, zorg voor iemand, vaste sport of club, vaste vrije tijd (bijvoorbeeld 's avonds), geen, sla over. Meer antwoorden mag. Vraag daarna alleen welke dagen of tijden. Is het om de week, vraag dan welke week: even of oneven.
 
 - Vraag nooit naar het waarom. "Om de week heb ik de kinderen" is genoeg.
 - Over mij krijgt alleen de agendaregel, zonder reden. Bijvoorbeeld: "om de week woensdagmiddag vrij".

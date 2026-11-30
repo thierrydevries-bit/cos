@@ -230,7 +230,7 @@ Een korte afronding. Wat een antwoord vraagt, stel je een voor een: eerst de age
 
 - wat er klaarstaat, met de link naar "Chief of staff" (in de lichte opzet: het blok Spelregels om te plakken);
 - welke `[CHECK]`-punten de gebruiker nog kan nalopen in het blok Instellingen in je Spelregels;
-- één regel over de agenda: "Zo lees ik je agenda: hard is [voorbeelden van vandaag], flexibel is [voorbeelden van vandaag], 15 minuten ruimte. Klopt dat?" Vul het blok Agenda aan op het woord van de gebruiker;
+- één regel over de agenda: "Zo lees ik je agenda: hard is [voorbeelden van vandaag], flexibel is [voorbeelden van vandaag], 15 minuten ruimte. Klopt dat?" Vul het blok Agenda aan op het woord van de gebruiker. Staat er nog geen `vast: ... vrij` achter Hard, vraag daarna één keer: "Zijn er vaste tijden die vrij blijven, ook als ze niet in je agenda staan? Bijvoorbeeld doordeweeks 19:00 tot 21:00." Zet een antwoord achter Hard als `vast: [dagen en tijden] vrij`, zonder reden. Geen antwoord of nee: zet niets (zie `agenda.md`, Leeg is niet vrij);
 - stel een eigen blok voor de weekreview voor, op de dag en de tijd uit de Instellingen. Na een ja zet je het in de schrijfagenda en vraag je: "Zie je het op je telefoon?" Geen testafspraak, want je verwijdert niets. Ziet de gebruiker het niet, dan staat die agenda op de telefoon uit;
 - alleen met Notion of Google Drive: "Zet de Claude-app op je telefoon. Onderweg tik je op de microfoon van je toetsenbord en zeg je: noteer, gevolgd door wat je kwijt wilt.";
 - "Later, als je wilt: je hoofd leegmaken, je doelen uitwerken (/doelen), je schrijfstijl als de scan is overgeslagen (/mijn-stem), modules zoals Feestdagen of Fit & mindful, en seintjes overdag. Ik bied ze een voor een aan in de weekreview.";

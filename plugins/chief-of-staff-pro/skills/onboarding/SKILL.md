@@ -5,7 +5,7 @@ description: 'Relax-module van Chief of Staff...and stuff: de eerste week na het
 
 # Onboarding (Relax)
 
-*Chief of Staff...and stuff · Relax.* Versie 0.5.1, 25 november 2026. Relax heette eerder Pro. De technische naam van de plug-in is nog `chief-of-staff-pro`.
+*Chief of Staff...and stuff · Relax.* Versie 0.6.0, 30 november 2026. Relax heette eerder Pro. De technische naam van de plug-in is nog `chief-of-staff-pro`.
 
 De eerste week na het inrichten. Eén nieuwe gewoonte per keer: elke werkdag één stap, in een blok van 30 tot 45 minuten dat al in de agenda staat. Elk blok is een kwartier voor de les, de resterende tijd om te testen en te finetunen. Na vijf stappen werkt de gebruiker zelf met de chief of staff. Seeing is believing: de onboarding is meteen een actie.
 
@@ -18,7 +18,7 @@ De onboarding werkt voor wie zelf inricht en voor wie samen inricht in een sessi
 | Dag | Stap | Wat de gebruiker merkt | Blok |
 |---|---|---|---|
 | 1 | Ingericht, zelf met `/inrichten` of samen in een sessie. De eerste briefing bekeken | Hij werkt | geen, dat is het inrichten |
-| 2 | Lees je briefing en reageer met één woord. Laat één mail klaarzetten | Antwoord ligt al klaar | 30 min |
+| 2 | Lees je briefing en reageer kort, met één letter of één zin. Laat één mail klaarzetten | Antwoord ligt al klaar | 30 min |
 | 3 | Praat één keer tegen je telefoon: "zet op de lijst: ..." | Niets meer onthouden | 30 min |
 | 4 | Maak je hoofd leeg (`/hoofd-leegmaken`) | Alles staat op één lijst | 45 min |
 | 5 | Lees je weekreview en keur één regel goed | Hij leert van je | 30 min |
@@ -73,7 +73,7 @@ De skill chief-of-staff roept dit aan bij het schrijven van de ochtendbriefing e
 
    | Stap | Hoe, in één zin |
    |---|---|
-   | 2 | Reageer op deze briefing met één woord, en zeg welke mail ik moet klaarzetten. |
+   | 2 | Reageer op deze briefing met een letter of een korte zin, zoals "dit hoeft niet", "dit altijd bovenaan" of "minder van [X]", en zeg welke mail ik klaarzet. |
    | 3 | Open de Claude-app op je telefoon, tik op de microfoon van je toetsenbord en zeg: "zet op de lijst", met wat je kwijt wilt. |
    | 4 | Typ `/hoofd-leegmaken` en neem tien minuten voor alles wat in je hoofd zit. |
    | 5 | Lees je weekreview en zeg bij één regelvoorstel "akkoord". |

@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.14.0 en Relax 0.6.0 · 30 november 2026
+- **Feedback in het begin.** De eerste tien briefings na het inrichten eindigen met één vraag: "Klopt dit? a) ja b) een punt hoort er niet in (zeg b1, b2 of b3) c) ik mis iets". Een letter, of b met het nummer, is genoeg. Daarna stopt de vraag vanzelf.
+- **Je ziet wat hij leert.** Keur je een regel goed, dan staat er in je eerstvolgende briefing één keer "Nieuw sinds [dag]: [regel]". In de weekreview staat "Wat ik deze week van je leerde".
+- **Leeg is niet vrij.** Bij het inrichten vraagt hij of er vaste tijden zijn die vrij blijven, ook als ze niet in je agenda staan. Bijvoorbeeld doordeweeks 19:00 tot 21:00. Daar plant hij niets in, ook geen blok voor een challenge of Tempo, en in de weekreview telt het niet als vrije ruimte.
+- **"Daar plan je nooit iets".** Zeg je dat over een tijd, dan vraagt hij of hij die vast vrij mag zetten. Na een ja staat het meteen in je agendaregels.
+- **Nieuw: `/werk-bij`.** Aan het eind van een blok werk in een gesprek: hij vat samen wat er besloten is en wat de volgende stap is, laat het zien, en schrijft het na je ok in je projecten en toezeggingen. Zo weet je briefing van morgen het ook.
+- **Vaste ritmes:** de klikvraag in de kennismaking heeft er een optie bij: vaste vrije tijd, bijvoorbeeld 's avonds.
+- **Relax 0.6.0:** stap 2 van de onboarding geeft voorbeelden van korte reacties, zoals "dit hoeft niet" of "minder van [X]". Tempo stelt nooit een vrij blok voor in een vaste vrije tijd.
+- **Gebruik je de plug-in al?** Na het bijwerken werkt alles zoals het werkte. De vraag in de eerste week krijg je alleen als je net bent ingericht. Vaste vrije tijd zet je erbij met "daar plan je nooit iets".
+
 ## 1.13.0 en Relax 0.5.1 · 25 november 2026
 - **Inrichten begint met je profiel.** Eerst acht klikvragen over jou, twee per blok: wie je bent, hoe je beslist, wat goed werk is en wat je nooit wilt zien. Pas daarna koppel je je mail en je agenda. Hij zegt vooraf hoeveel vragen er komen. Meer antwoorden mag, en bij waar je hem voor nodig hebt zet je ze op volgorde.
 - **Je profiel heeft geen open vragen.** Alleen "over drie weken is het gelukt als" blijft open.

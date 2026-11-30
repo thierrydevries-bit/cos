@@ -17,7 +17,7 @@ Dit zijn voorbeelden, geen lijst om af te werken. Bedenk er gerust andere. Noem 
 ## Hoe
 
 1. **Loopt er al een?** Staat er bij Challenge een einddatum van vandaag of later, noem die dan en vraag: "Doorgaan, stoppen of wisselen?" Eén challenge tegelijk.
-2. **Kijken.** Lees de Focus, Ruimte voor en wat onder Geleerd staat. Gebruik de agenda alleen om vrije tijd te zien. De inhoud van afspraken gebruik je niet en noem je niet.
+2. **Kijken.** Lees de Focus, Ruimte voor en wat onder Geleerd staat. Gebruik de agenda alleen om vrije tijd te zien. Een vast ritme achter Hard is geen vrije tijd, ook als de agenda daar leeg is (zie `agenda.md`). De inhoud van afspraken gebruik je niet en noem je niet.
 3. **Drie voorstellen,** één per soort, elk in één regel en passend bij de vrije tijd die week. Noemt de gebruiker er zelf een, gebruik die dan als hij binnen de Grenzen past. Past hij niet, zeg dat en stel iets anders voor. Noemt de gebruiker alleen een soort, geef dan drie voorstellen van die soort.
 4. **Klein maken.** Eén zin: wat, hoe lang, en wat telt als gedaan. Standaard zeven dagen vanaf morgen.
 5. **Vragen:** "Challenge accepted?" Alleen na een ja ga je door.
