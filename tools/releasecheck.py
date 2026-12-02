@@ -168,6 +168,66 @@ def check_repo(wortel):
             fout(wortel / "CHANGELOG.md", f"bovenste kop noemt versie {v} niet: {kop_log}")
 
 
+SLEUTELS = ("Naam", "Gelukt als", "Taken", "Weekreview", "Challenge", "Onboarding", "Kennismaking", "Inboxronde", "Dashboard")
+IN_GEHEUGEN = (
+    "| Wat | titel", "| Wie |", "| Deadline |", "| Omvang |", "| Laatst gecontroleerd |", "| Domein |",
+    "Mij beloofd", "Wacht op ander", "| Project | titel", "| Volgende actie |", "Actief, Wacht",
+    "| Soort | select | Ochtend, Weekreview", "| Punten |", "Top 3", "| Reactie | select |",
+    "Gebruikt zonder aanpassing", "Aangepast", "| Datum |", "| Opnieuw bekijken |",
+    "XS (een kwartier)", "XL (een halve dag of meer)", "Klein, Middel, Groot",
+)
+IN_DASHBOARD = (
+    "Chief of staff · Spelregels", "'Toezeggingen'", "'Projecten'", "'Briefinglog'", "'Parkeerplaats'",
+    "Gebruikt zonder aanpassing", "'Weekreview'", "'Ochtend'", "Opnieuw bekijken", "Laatst gecontroleerd",
+)
+TOOLS = ("notion-search", "notion-fetch", "notion-query-data-sources", "list_events",
+         "outlook_calendar_search", "find-tasks-by-date")
+
+
+def check_contract(wortel):
+    """Het CoS Dashboard leest vaste namen uit de plug-in. Zie relax-dashboard/CONTRACT.md."""
+    bron = wortel / "relax-dashboard"
+    if not bron.is_dir():
+        return
+    ref = wortel / "plugins" / "chief-of-staff-and-stuff" / "skills" / "chief-of-staff" / "references"
+    geheugen = (ref / "geheugen.md").read_text(encoding="utf8")
+    alle_ref = "\n".join(p.read_text(encoding="utf8") for p in ref.glob("*.md"))
+    if "Chief of staff · Spelregels" not in alle_ref:
+        fout(ref, "de titel 'Chief of staff · Spelregels' staat er niet meer in (contract dashboard)")
+    for s in SLEUTELS:
+        if not re.search(rf"^{re.escape(s)}:\s", geheugen, re.M):
+            fout(ref / "geheugen.md", f"regel '{s}:' ontbreekt in de Instellingen (contract dashboard)")
+    for s in IN_GEHEUGEN:
+        if s not in geheugen:
+            fout(ref / "geheugen.md", f"'{s}' ontbreekt (contract dashboard)")
+    skill = wortel / "plugins" / "chief-of-staff-pro" / "skills" / "dashboard"
+    html_pad = skill / "assets" / "cos-dashboard.html"
+    if not html_pad.exists():
+        fout(html_pad, "het gebouwde dashboard ontbreekt")
+        return
+    html = html_pad.read_text(encoding="utf8")
+    if (bron / "build.py").exists():
+        sys.dont_write_bytecode = True
+        sys.path.insert(0, str(bron))
+        try:
+            import build
+            if build.bouw() != html:
+                fout(html_pad, "loopt niet gelijk met relax-dashboard/src.html; draai relax-dashboard/build.py")
+        except SystemExit as e:
+            fout(bron / "build.py", f"bouwen mislukt: {e}")
+        finally:
+            sys.path.pop(0)
+    for s in IN_DASHBOARD:
+        if s not in html:
+            fout(html_pad, f"'{s}' ontbreekt (contract dashboard)")
+    skilltekst = (skill / "SKILL.md").read_text(encoding="utf8") if (skill / "SKILL.md").exists() else ""
+    for t in TOOLS:
+        if t not in html:
+            fout(html_pad, f"roept tool '{t}' niet aan (contract dashboard)")
+        if t not in skilltekst:
+            fout(skill / "SKILL.md", f"geeft de pagina tool '{t}' niet (contract dashboard)")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--skill", help="controleer alleen deze skillmap")
@@ -175,7 +235,9 @@ def main():
     if a.skill:
         check_skill(pathlib.Path(a.skill).resolve())
     else:
-        check_repo(pathlib.Path(__file__).resolve().parent.parent)
+        wortel = pathlib.Path(__file__).resolve().parent.parent
+        check_repo(wortel)
+        check_contract(wortel)
     if fouten:
         print(f"RELEASE STOPT: {len(fouten)} vondst(en)")
         for r in fouten:

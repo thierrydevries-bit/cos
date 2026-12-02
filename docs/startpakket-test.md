@@ -4,7 +4,7 @@
 
 ## Over jou
 - Naam: Sam Voorbeeld
-- Mailadres: sam@example.com
+- Mailadres: [het adres van je testaccount]
 - Mail en agenda: Google
 - Werkdagen: ma, di, wo, do
 - Briefing om: 08:00

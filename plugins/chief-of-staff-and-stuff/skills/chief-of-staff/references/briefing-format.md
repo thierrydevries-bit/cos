@@ -5,7 +5,7 @@
 Een briefing heeft twee soorten punten, samen hooguit vijf:
 
 - **Belangrijk vandaag**, hooguit drie: de punten waar de dag om draait. Loop de lijst hieronder van boven naar beneden en stop bij drie.
-- **Even tussendoor**, hooguit twee: acties met omvang Klein (een kwartier of minder, zie `werkwijze.md`) die vandaag kunnen of moeten. Kies eerst wat iemand anders verder helpt, dan wat het oudst is. Past het in een gat in de agenda, zeg dan waar.
+- **Even tussendoor**, hooguit twee: acties met omvang XS (een kwartier of minder; Klein in een oudere opzet, zie `werkwijze.md`) die vandaag kunnen of moeten. Kies eerst wat iemand anders verder helpt, dan wat het oudst is. Past het in een gat in de agenda, zeg dan waar.
 
 Vijf is een maximum, geen doel. Zijn er geen kleine acties, dan blijft het bij de belangrijke. Een groot punt wordt nooit "even tussendoor" om ruimte te maken.
 

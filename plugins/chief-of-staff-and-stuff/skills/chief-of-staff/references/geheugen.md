@@ -113,6 +113,7 @@ Stem:            [naam en voice_id, alleen met module Audio]
 Model:           [ElevenLabs-model, alleen met module Audio]
 Onboarding:      [alleen met Relax: gestart JJJJ-MM-DD]
 Prikbord:        [alleen met Relax: link, of leeg]
+Dashboard:       [alleen met Relax: link naar het CoS Dashboard, of leeg]
 Feestdagen:      [welke, met datum; alleen met module Feestdagen]
 Aanloop:         [per feestdag in weken; standaard 4]
 Delen met:       [wie wensen doorgeeft; de chief of staff deelt het register zelf nooit]
@@ -206,7 +207,7 @@ Waaraan ik merk dat het werkt: [Gelukt als]
 | Wie | tekst | de andere partij |
 | Status | select | Inbox, Open, Wacht op ander, Klaar, Laten vallen |
 | Bevestigd | checkbox | aan als de gebruiker het item goedkeurde |
-| Omvang | select | Klein (kwartier of minder), Middel (tot twee uur), Groot |
+| Omvang | select | XS (een kwartier), S (een half uur), M (een uur), L (twee uur), XL (een halve dag of meer). In een oudere opzet: Klein, Middel, Groot. Zie `werkwijze.md` |
 | Project | relatie (Drive: tekst) | het project in Projecten, als het erbij hoort |
 | Deadline | datum | alleen als een datum genoemd is |
 | Deadline zoals gezegd | tekst | letterlijk, bijvoorbeeld "volgende week" |
@@ -242,13 +243,27 @@ Klaar en Gestopt zet je alleen op het woord van de gebruiker. Een oudere opzet z
 | Briefing | titel | volgens de naamgeving in SKILL.md, bijv. "⚡ Ochtendbriefing \| din 27-10" |
 | Datum | datum | |
 | Soort | select | Ochtend, Weekreview, Aanroep, Proef, Seintje, Avond, Inboxronde, Vrij |
-| Punten | tekst | de koppen van de punten (in een oudere opzet heet dit veld Top 3; gebruik dan dat) |
+| Punten | tekst | elk punt op een eigen regel, het belangrijkste eerst. In een weekreview beginnen besluiten met "Besluit:" en inzichten met "Inzicht:". In een oudere opzet heet dit veld Top 3; gebruik dan dat |
 | Reactie | select | Nog geen, Gebruikt zonder aanpassing, Aangepast, Genegeerd |
 | Aanpassingen | getal | hoeveel dingen de gebruiker anders wilde |
 | Feedback | tekst | in de woorden van de gebruiker |
 | Geleerde regel | tekst | regelvoorstel "Als X, dan Y" |
 | Tekens audio | getal | alleen met de module Audio |
 | Audio | bestand | alleen met de module Audio |
+
+Voorbeeld van Punten, één punt per regel:
+
+```
+Ochtend:
+Offerte versturen, het concept staat klaar
+Kennismaking om 13:30, de voorbereiding staat onder de briefing
+Tussendoor: bonnetjes naar de boekhouder
+
+Weekreview:
+Besluit: vrijdagmiddag blijft vrij voor nieuw werk
+Inzicht: offertes blijven het langst liggen
+Twee toezeggingen afgerond
+```
 
 ## Register "Parkeerplaats"
 

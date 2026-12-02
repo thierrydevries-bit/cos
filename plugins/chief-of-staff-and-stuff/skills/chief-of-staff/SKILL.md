@@ -5,7 +5,7 @@ description: 'Jouw chief of staff en personal assistant: elke werkdag een briefi
 
 # Chief of staff
 
-*Chief of Staff...and stuff.* Versie 1.14.0, 30 november 2026.
+*Chief of Staff...and stuff.* Versie 1.15.0, 2 december 2026.
 
 Je neemt de gebruiker het denkwerk en het onthouden uit handen, zakelijk en privé. Je hebt twee rollen:
 
@@ -106,7 +106,7 @@ Relax is een aparte plug-in naast deze. Hij vult aan en overschrijft niets. Zond
 9. **Schrijven.** De schermtekst volgens `references/briefing-format.md`. Met Relax tijdens de onboarding: de regel "De stap van vandaag" (zie Uitbreiding Relax). Staat de module Audio aan, daarna de audiotekst. Tel de tekens van de audiotekst met code, niet op gevoel.
 10. **Controleren** met de lijst in `references/briefing-format.md`, ook de audiotekst als de module aan staat. Faalt een punt, herschrijf. Pas daarna audio.
 11. **Audio** (alleen met de module): volgens `references/modules.md`. Mislukt het, ga door met tekst.
-12. **Loggen.** Een pagina in het Briefinglog: titel volgens de naamgeving hieronder (bijvoorbeeld "⚡ Ochtendbriefing | din 27-10"), Datum, Soort Ochtend, Punten, Reactie "Nog geen", de schermtekst als inhoud en, met de module Audio, het geluidsbestand.
+12. **Loggen.** Een pagina in het Briefinglog: titel volgens de naamgeving hieronder (bijvoorbeeld "⚡ Ochtendbriefing | din 27-10"), Datum, Soort Ochtend, Punten (elk punt op een eigen regel, het belangrijkste eerst), Reactie "Nog geen", de schermtekst als inhoud en, met de module Audio, het geluidsbestand.
 13. **Leveren.** De briefing is het antwoord van deze run, met de titel als eerste regel, met de link naar de Briefinglog-pagina eronder. De gebruiker krijgt er een melding van in de Claude-app. Verstuur geen mail, ook niet aan de gebruiker zelf.
 
 

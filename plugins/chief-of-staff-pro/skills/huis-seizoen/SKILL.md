@@ -5,7 +5,7 @@ description: 'Relax-module van Chief of Staff...and stuff: de seintjes voor het 
 
 # Huis en seizoen (Relax)
 
-*Chief of Staff...and stuff · Relax.* Versie 0.6.0, 30 november 2026.
+*Chief of Staff...and stuff · Relax.* Versie 0.7.0, 2 december 2026.
 
 Kleine seintjes die op de achtergrond meedraaien: niet continu, wel op tijd. Je leest het register Huis en onderhoud en het weer. Je doet zelf niets in huis en je koopt niets.
 

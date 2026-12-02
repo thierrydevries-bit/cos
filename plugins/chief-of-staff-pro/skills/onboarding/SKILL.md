@@ -5,7 +5,7 @@ description: 'Relax-module van Chief of Staff...and stuff: de eerste week na het
 
 # Onboarding (Relax)
 
-*Chief of Staff...and stuff · Relax.* Versie 0.6.0, 30 november 2026. Relax heette eerder Pro. De technische naam van de plug-in is nog `chief-of-staff-pro`.
+*Chief of Staff...and stuff · Relax.* Versie 0.7.0, 2 december 2026. Relax heette eerder Pro. De technische naam van de plug-in is nog `chief-of-staff-pro`.
 
 De eerste week na het inrichten. Eén nieuwe gewoonte per keer: elke werkdag één stap, in een blok van 30 tot 45 minuten dat al in de agenda staat. Elk blok is een kwartier voor de les, de resterende tijd om te testen en te finetunen. Na vijf stappen werkt de gebruiker zelf met de chief of staff. Seeing is believing: de onboarding is meteen een actie.
 
@@ -61,6 +61,7 @@ Staat de regel Onboarding al in de Instellingen? Plan dan niets opnieuw en zeg w
 4. **Na "go":** zet de blokken in de eigen agenda, zonder gasten. Titel: `Werkblok chief of staff: stap [N], [stap]`. Het woord werkblok maakt het blok flexibel (zie `agenda.md`). In de beschrijving: de stap en wat de gebruiker merkt, uit de tabel, en de regel "Een kwartier voor de les, de resterende tijd om te testen en te finetunen." Zonder go zet je niets.
 5. **Instellingen.** Zet de regel Onboarding met de startdatum in het blok Instellingen. Noemt de gebruiker een link naar het prikbord, zet die bij Prikbord. Anders blijft Prikbord leeg. In de lichte opzet pas je na een ja de opdracht van de geplande taken aan, of geef je de twee regels om te plakken. Dit is een van de keren dat je de Spelregels zelf aanvult, zoals bij het aanzetten van een module in de basis.
 6. **Afronden** in hooguit drie regels: welke blokken er staan, dat de stap van de dag elke ochtend onderaan de briefing staat, en dat stap 5 de weekreview na stap 4 is.
+7. **Je dashboard,** als laatste stap van het inrichten. Staat er nog geen regel Dashboard in de Instellingen en werkt het geheugen in Notion, vraag dan: "Zal ik je dashboard nu neerzetten? Dat duurt een paar minuten." Na een ja volg je de skill dashboard. Bij een nee, of als er geen tijd meer is, noem je het op dag 2 (zie De stap van vandaag).
 
 ## De stap van vandaag (in de briefing)
 
@@ -78,10 +79,11 @@ De skill chief-of-staff roept dit aan bij het schrijven van de ochtendbriefing e
    | 4 | Typ `/hoofd-leegmaken` en neem tien minuten voor alles wat in je hoofd zit. |
    | 5 | Lees je weekreview en zeg bij één regelvoorstel "akkoord". |
 
-3. **Stap 5** staat bovenaan de weekreview, niet in de ochtendbriefing. Staat er een link bij Prikbord, zet die erachter: "Meer tips en vragen van anderen: [prikbord]." Staat er niets, laat de zin weg.
-4. Vind je het blok van vandaag niet in de agenda, laat dan "Je blok staat om ..." weg. Plan het niet zelf opnieuw in een geplande run.
-5. Na stap 5: één regel onder de weekreview: "Je onboarding is klaar. Vanaf nu ben je los." Daarna lever je niets meer.
-6. Staat er een link bij Stand, werk die pagina dan bij in de weekreview van stap 5 (`stand.md` van de basis). Stel daar ook de keuze voor uit "Na de onboarding" in dat bestand.
+3. **Dashboard op dag 2.** Staat er bij stap 2 nog geen regel Dashboard in de Instellingen en werkt het geheugen in Notion, zet dan één regel onder de stap: "Nog geen dashboard? Typ `/dashboard`." Alleen op dag 2, daarna niet meer.
+4. **Stap 5** staat bovenaan de weekreview, niet in de ochtendbriefing. Staat er een link bij Prikbord, zet die erachter: "Meer tips en vragen van anderen: [prikbord]." Staat er niets, laat de zin weg.
+5. Vind je het blok van vandaag niet in de agenda, laat dan "Je blok staat om ..." weg. Plan het niet zelf opnieuw in een geplande run.
+6. Na stap 5: één regel onder de weekreview: "Je onboarding is klaar. Vanaf nu ben je los." Daarna lever je niets meer.
+7. Staat er een link bij Stand, werk die pagina dan bij in de weekreview van stap 5 (`stand.md` van de basis). Stel daar ook de keuze voor uit "Na de onboarding" in dat bestand.
 
 ## Waar sta ik?
 
