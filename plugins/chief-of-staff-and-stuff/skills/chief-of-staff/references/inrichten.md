@@ -247,6 +247,8 @@ Met een startpakket mag de afronding twee regels langer: de extra skills en wat 
 
 Maak de pagina uit `stand.md`, na de afronding en na de ene taak uit het startpakket als die er is. Zeg in één regel: "Hier zie je wat er staat en wat nog open is: [link]. De pagina is privé tot je hem deelt." Stopt de gebruiker eerder, geef dan de korte stand uit `stand.md`. In de lichte opzet laat je de zin met de link weg. Wat open blijft, biedt de briefing in de eerste maand stap voor stap aan (`restant.md`).
 
+**Met Relax, als allerlaatste.** Staat de skill `chief-of-staff-pro:dashboard` in je lijst, werkt het geheugen in Notion en staat er nog geen regel Dashboard in de Instellingen, vraag dan na de stand: "Zal ik je dashboard nu neerzetten? Dat duurt een paar minuten." Na een ja volg je die skill. Na een nee, of als de gebruiker stopt: de onboarding noemt het op dag 2.
+
 ## Later: wat de weekreview aanbiedt
 
 Deze stappen zaten vroeger in het inrichten. Nu biedt het verbeterblok van de weekreview ze aan (zie `weekreview.md`), of de gebruiker vraagt erom.

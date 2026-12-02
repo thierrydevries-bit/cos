@@ -2,11 +2,11 @@
 
 ## 1.15.0 en Relax 0.7.0 · 2 december 2026
 - **Relax 0.7.0: het CoS Dashboard.** Zeg `/dashboard`. Je chief of staff zet één pagina neer in je eigen Claude: je dag, wat er open ligt, waar je heen wilt, je ritme en de tijd die vrijkomt. Het leest live mee met je Notion, je agenda en eventueel Todoist. In de Claude-app op je computer zet je het als app neer. Het dashboard verandert niets.
-- **Google Agenda of Outlook.** Het dashboard leest Google Agenda, of Outlook via de koppeling Microsoft 365. Outlook is nog niet getest met een echt account.
-- **In de onboarding.** Het dashboard is de laatste stap van het inrichten. Lukt dat niet meer die dag, dan staat het op dag 2 onder de stap van vandaag.
+- **Google Agenda en Outlook.** Het dashboard leest Google Agenda en Outlook (via de koppeling Microsoft 365), samen als je ze allebei hebt. Outlook is nog niet getest met een echt account.
+- **Bij het inrichten.** Het dashboard is de allerlaatste stap van het inrichten. Lukt dat niet meer die dag, dan staat het op dag 2 onder de stap van vandaag.
 - **Challenges als voorbeeld.** Zolang je geen challenge hebt en nog geen weekreview deed, toont het dashboard twee suggesties met het label "Voorbeeld". Na je eerste weekreview alleen je eigen challenge.
 - **Punten op losse regels.** In je Briefinglog staat elk punt van de briefing op een eigen regel, het belangrijkste eerst. De weekreview schrijft besluiten als "Besluit:" en inzichten als "Inzicht:". Zo lees je het log beter terug, en het dashboard ook.
-- **Omvang van XS tot XL.** Nieuwe toezeggingen krijgen een omvang van XS (een kwartier) tot XL (een halve dag). Wie nog Klein, Middel en Groot heeft, houdt die. In een weekreview krijg je één keer het aanbod om fijner te gaan. Pas na je ja zet hij je open items om, en de oude opties blijven staan.
+- **Omvang van XS tot XL.** Nieuwe toezeggingen krijgen een omvang van XS (een kwartier) tot XL (een halve dag). Wie nog Klein, Middel en Groot heeft, houdt die. In een weekreview krijg je één keer het aanbod om fijner te gaan. Pas na je ja zet hij je open items om, en de oude opties blijven staan. Zeg je nee, dan vraagt hij het niet meer.
 - **Gebruik je de plug-in al?** Alles werkt zoals het werkte. Met Relax zeg je `/dashboard` als je het dashboard wilt.
 
 ## 1.14.0 en Relax 0.6.0 · 30 november 2026

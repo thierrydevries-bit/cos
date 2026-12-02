@@ -21,13 +21,13 @@ def bouw():
     iconen = json.loads((HIER / "ruimte-iconen.json").read_text(encoding="utf8"))
     vervang = {
         "__RUIMTE_ICONEN__": json.dumps(iconen).replace("</", "<\\/"),
-        "__BEELDMERK__": (HIER / "beeldmerk176.b64").read_text(encoding="utf8").strip(),
         "__FAVICON__": (HIER / "favicon.b64").read_text(encoding="utf8").strip(),
         "__ICOON__": (HIER / "icoon256.b64").read_text(encoding="utf8").strip(),
     }
     for sleutel, waarde in vervang.items():
         h = h.replace(sleutel, waarde)
-    if any(k in h for k in vervang):
+    import re
+    if any(k in h for k in vervang) or re.search(r"__[A-Z_]{4,}__", h):
         sys.exit("Een plekhouder is niet vervangen.")
     return h
 

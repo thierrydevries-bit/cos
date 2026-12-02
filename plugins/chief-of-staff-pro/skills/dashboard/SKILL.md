@@ -15,11 +15,13 @@ Het dashboard leest vaste namen: de titel "Chief of staff · Spelregels", de reg
 
 ## Neerzetten
 
-Alleen in een gesprek met de gebruiker, nooit in een geplande run. Reken op een paar minuten.
+Alleen in een gesprek met de gebruiker, nooit in een geplande run. Reken op een paar minuten. Bij `/inrichten` is dit de allerlaatste stap.
+
+Staat er al een regel Dashboard in de Instellingen, vraag dan eerst: "Je hebt al een dashboard. Wil je een nieuwe versie neerzetten?" Na een nee stop je. Na een ja zet je een nieuwe pagina neer en vervang je de link. De oude pagina haalt de gebruiker zelf weg.
 
 1. **Geheugen.** Het dashboard werkt alleen met het geheugen in Notion. Staat bij Geheugen "Google Drive" of "licht", zeg dan: "Het dashboard leest uit Notion. Met jouw opzet werkt het nog niet." en stop.
-2. **Koppelingen.** Kijk welke koppelingen in dit gesprek werken. Nodig: **Notion**, en een agenda: **Google Calendar**, of **Microsoft 365** voor Outlook. **Todoist** mag erbij. Ontbreekt er een die nodig is, noem hem en zeg waar: "Koppel eerst [naam]: klik op **Customize**, dan **Connectors**." Microsoft 365 werkt in elk geval met een werk- of schoolaccount. Beloof niets voor een persoonlijk Outlook-adres.
-3. **Neerzetten als artifact.** Het dashboard is het bestand `assets/cos-dashboard.html` in deze skill. Lees het helemaal en zet het neer als nieuwe artifact in het account van de gebruiker, precies zoals het is: verander geen code en geen tekst. Titel: `Present · Chief of Staff ...and stuff · dashboard`. Geef de pagina daarna precies deze koppelingen en niets meer:
+2. **Koppelingen.** Kijk welke koppelingen in dit gesprek werken. Nodig: **Notion**, en een agenda: **Google Calendar**, of **Microsoft 365** voor Outlook. **Todoist** mag erbij. Ontbreekt er een die nodig is, noem hem en zeg waar: "Koppel eerst [naam]: klik op **Customize**, dan **Connectors**." Het dashboard leest Google Agenda en Outlook samen, als ze allebei gekoppeld zijn. Microsoft 365 werkt in elk geval met een werk- of schoolaccount. Outlook is nog niet getest met een echt account: zeg dat eerlijk tegen wie Outlook gebruikt, en vraag of de agenda klopt.
+3. **Neerzetten als artifact.** Het dashboard is het bestand `assets/cos-dashboard.html` in deze skill. Zet het neer als nieuwe artifact in het account van de gebruiker, precies zoals het is: verander geen code en geen tekst. Kan je artifact-tool een bestand publiceren vanaf een pad, gebruik dat dan, zodat de inhoud niet door jou heen hoeft. Anders lees je het helemaal en publiceer je het letterlijk. Titel: `Present · Chief of Staff ...and stuff · dashboard`. Geef de pagina pas na het publiceren precies deze koppelingen en niets meer:
 
    ```json
    {
@@ -47,11 +49,9 @@ Alleen in een gesprek met de gebruiker, nooit in een geplande run. Reken op een 
    - Het dashboard verandert niets. Wat je in Claude met je chief of staff doet, zie je na **Ververs**.
 6. **Instellingen.** Zet in het blok Instellingen de regel `Dashboard: [link]`, met de link naar de pagina. Dit is een van de keren dat je de Spelregels zelf aanvult, zoals bij het aanzetten van een module in de basis.
 
-Staat er al een regel Dashboard, vraag dan eerst: "Je hebt al een dashboard. Wil je een nieuwe versie neerzetten?" Na een ja zet je een nieuwe pagina neer en vervang je de link. De oude pagina haalt de gebruiker zelf weg.
-
 ## Regels
 
 - **Alleen lezen.** Het dashboard schrijft niets in Notion, de agenda of de takenlijst. De zinnen om te kopiëren plakt de gebruiker zelf in Claude, en daar gelden de gewone regels.
-- **Ieder zijn eigen dashboard.** Een gedeelde link laat geen gegevens zien. Wil een collega of partner het ook, dan zet die het in zijn eigen Claude neer.
+- **Ieder zijn eigen dashboard.** Een gedeelde link laat jouw gegevens niet zien: wie hem opent, ziet hooguit zijn eigen gegevens. Wil een collega of partner het ook, dan zet die het in zijn eigen Claude neer.
 - **Telefoon:** beloof niet dat de koppelingen op de telefoon werken.
 - **Schrijven:** B1, korte zinnen, geen lange streepjes, in de taal uit de Instellingen. Knoppen in Claude Engels en vet.

@@ -281,7 +281,7 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="basis" id="b-basis"></div>
   <div class="cats" id="b-tools"></div>
   <div class="card start"><p class="lbl" style="margin:0">Weet je niet waar te beginnen?</p><div class="zeg" id="tz-alg">Kijk welke koppelingen ik al heb en stel er drie voor die bij mijn werk passen. Begeleid me daarna stap voor stap bij het koppelen.</div><div class="actie"><button type="button" class="vol" data-kopieer="tz-alg">Kopieer de zin</button></div></div>
-  <p class="note">Koppelen doe je in Claude: Instellingen, Connectors.</p>
+  <p class="note">Koppelen doe je in Claude: <b>Customize</b>, dan <b>Connectors</b>.</p>
 </div></section>
 
 <footer><div class="in"><span>Alleen lezen. Dit dashboard verandert niets in je Notion, agenda of takenlijst.</span><span id="bron">De gegevens op deze pagina zijn verzonnen, als voorbeeld.</span></div></footer>
@@ -430,7 +430,7 @@ const txt=p=>{const t=typeof p==='string'?p:(p?.text||p?.content||p?.markdown||J
 const dmy=s=>{const d=s?new Date(s.slice(0,10)+'T12:00:00'):null;return d?d.toLocaleDateString('nl-NL',{day:'numeric',month:'short'}):''};
 const hm=d=>`${d.getHours()}:${pad(d.getMinutes())}`;
 /* dagstart in losse punten: genummerd, nieuwe regel, puntkomma, of een kopje als "Wacht:" na een punt */
-const splits=t=>!t?[]:t.split(/\n+|;\s+|\s(?=\d{1,2}[.)]\s)|(?<=[.!?])\s+(?=[A-Z\u00C0-\u017F][\w\u00C0-\u017F' -]{1,24}:\s)/).map(s=>s.replace(/^[\s\d.)*-]+/,'').replace(/[.;]\s*$/,'').trim()).filter(s=>s.length>2).reduce((o,s)=>{if(o.length&&/^[a-z\u00E0-\u00FF]/.test(s))o[o.length-1]+='; '+s;else o.push(s);return o},[]);
+const splits=t=>!t?[]:t.split(/\n+|;\s+|\s(?=\d{1,2}[.)]\s)|(?<=[.!?])\s+(?=[A-Z\u00C0-\u017F][\w\u00C0-\u017F' -]{1,24}:\s)/).map(s=>s.replace(/^[\s*-]*(\d{1,2}[.)]\s+)?/,'').replace(/[.;]\s*$/,'').trim()).filter(s=>s.length>2).reduce((o,s)=>{if(o.length&&/^[a-z\u00E0-\u00FF]/.test(s))o[o.length-1]+='; '+s;else o.push(s);return o},[]);
 const MAATVAN=v=>{const s=String(v||'').trim().toUpperCase();if(/^XS/.test(s))return'XS';if(/^XL/.test(s))return'XL';if(/^[SML]\b/.test(s))return s[0];if(/^KLEIN/.test(s))return'XS';if(/^GROOT/.test(s))return'XL';return'M'};
 async function profielNaam(){try{const u=await (window.claude?.use?.('user')??Promise.resolve(null));if(!u)return'';const me=await u.me?.();if(me&&typeof me==='object'&&me.name)return me.name;const id=me&&typeof me==='string'?me:await u.id?.();if(!id)return'';const ps=await u.profiles([id]);return ps?.[id]?.name||''}catch(e){return''}}
 async function loadLive(vers){
@@ -438,17 +438,25 @@ async function loadLive(vers){
   if(!mcp)return null;
   const call=(srv,tool,input)=>mcp.callTool(srv,tool,input,{cache:vers?{refresh:true,staleTime:0,gcTime:3600000}:{staleTime:60000,gcTime:3600000}}).then(r=>r.payload);
   const D=JSON.parse(JSON.stringify(DEMO));D.mis={};D.basis=[];
+  /* live begint leeg: wat een bron niet geeft, blijft leeg en wordt nooit voorbeelddata */
+  D.naam='';D.agenda=[];D.briefing.punten=[];D.open={mij:[],vrij:[],wacht:[]};D.koers.gelukt='';D.koers.projecten=[];
+  D.koers.inrichting={dag:null,van:21,stappen:[['Spelregels en geheugen',0],['Ochtendbriefing',0],['Kennismaking, 0 van 4 blokken',0],['Eerste weekreview',0],['Inboxronde',0]]};
+  D.ritme.weekreview={dag:'vrijdag',tijd:'15:00',laatst:'',besluiten:[],inzichten:[],punten:[]};D.ritme.dagen=[];D.ritme.volgende=null;D.ritme.challenges=null;
+  D.ruimte.week=[];D.ruimte.parkeer=[];D.taken='';
+  D.probeer[0].past='Voor je volgende afspraak';D.probeer[0].zeg='Bereid me voor op mijn eerstvolgende afspraak.';
   const bron=async naam=>{const r=await call(NOTION,'notion-search',{query:naam,page_size:10});const res=r?.results||[];
     const db=res.filter(x=>x.type==='database'&&clean(x.title).toLowerCase()===naam.toLowerCase());
     const hit=db.find(x=>/chief of staff/i.test(x.path||''))||db[0];if(!hit)return null;
     if(hit.data_source_url)return hit.data_source_url;
     const m=txt(await call(NOTION,'notion-fetch',{id:hit.url||hit.id})).match(/collection:\/\/[0-9a-f-]{36}/);return m?m[0]:null};
-  const rijen=async(naam,limit=100,sort)=>{const ds=await bron(naam);if(!ds)return null;
-    const p=await call(NOTION,'notion-query-data-sources',{data:Object.assign({mode:'rows',data_source_url:ds,limit},sort?{sort}:{})});return p?.results||[]};
+  const rijen=async(naam,limit=100,sort,filter)=>{const ds=await bron(naam);if(!ds)return null;limit=Math.min(limit,100);
+    const vraag=f=>call(NOTION,'notion-query-data-sources',{data:Object.assign({mode:'rows',data_source_url:ds,limit},sort?{sort}:{},f?{filter:f}:{})});
+    let p;try{p=await vraag(filter)}catch(e){if(!filter)throw e;p=await vraag(null)}return p?.results||[]};
+  const OPEN={type:'group',operator:'and',filters:[{type:'property',property:'Status',propertyType:'select',operator:'enum_is',value:[{type:'exact',value:'Open'},{type:'exact',value:'Inbox'},{type:'exact',value:'Wacht op ander'}]}]};
   const spelregels=async()=>{const r=await call(NOTION,'notion-search',{query:'Chief of staff · Spelregels',page_size:5});
     const hit=(r?.results||[]).find(x=>x.type==='page'&&/spelregels/i.test(x.title||''));if(!hit)return null;return txt(await call(NOTION,'notion-fetch',{id:hit.url||hit.id}))};
   const week=new Date(now);week.setDate(week.getDate()+8);
-  const [tz,pr,br,pk,sp,cal,pn,td]=await Promise.allSettled([rijen('Toezeggingen',150),rijen('Projecten',50),rijen('Briefinglog',40,[{property:'Datum',direction:'descending'}]),rijen('Parkeerplaats',50),spelregels(),
+  const [tz,pr,br,pk,sp,cal,pn,td]=await Promise.allSettled([rijen('Toezeggingen',100,null,OPEN),rijen('Projecten',50),rijen('Briefinglog',40,[{property:'Datum',direction:'descending'}]),rijen('Parkeerplaats',50),spelregels(),
     call(CAL,'list_events',{startTime:TODAY+'T00:00:00',endTime:ymd(week)+'T00:00:00',orderBy:'startTime',pageSize:250}),profielNaam(),
     call(TODO,'find-tasks-by-date',{startDate:'today',limit:50})]);
   const val=x=>x.status==='fulfilled'?x.value:null;
@@ -458,9 +466,14 @@ async function loadLive(vers){
     const schema=async()=>{try{return (await mcp.describeTool(MS,'outlook_calendar_search'))?.inputSchema||null}catch(e){return null}};
     let sch=await schema();
     if(!sch){try{await call(MS,'outlook_calendar_search',{})}catch(e){if(['server_not_connected','needs_reauth','not_in_manifest','blocked_by_policy','approval_required','not_granted','capability_disabled'].includes(e?.code))return null}sch=await schema()}
-    const props=Object.keys(sch?.properties||{}),pick=re=>props.find(k=>re.test(k)),inp={};
-    const van=pick(/start|after|from|begin|min/i),tot=pick(/end|before|until|^to$|max(?!_?results)/i),q=pick(/^(query|q|search|keyword|keywords|text)$/i),lim=pick(/limit|top|count|size|results/i);
-    if(van)inp[van]=TODAY+'T00:00:00';if(tot)inp[tot]=ymd(week)+'T00:00:00';if(q&&(sch?.required||[]).includes(q))inp[q]='*';if(lim)inp[lim]=100;
+    const props=Object.keys(sch?.properties||{}),inp={};
+    const pick=namen=>{for(const n of namen){const k=props.find(x=>x.toLowerCase()===n.toLowerCase());if(k)return k}return null};
+    const van=pick(['startDateTime','start_date_time','startDate','start_date','startTime','start_time','start','timeMin','time_min','rangeStart','range_start','from','after']);
+    const tot=pick(['endDateTime','end_date_time','endDate','end_date','endTime','end_time','end','timeMax','time_max','rangeEnd','range_end','to','before','until']);
+    const lim=pick(['top','limit','maxResults','max_results','pageSize','page_size','size']);
+    const q=pick(['query','q','search','searchQuery','search_query','keyword','keywords','text']);
+    const datum=(k,d)=>/^date$/i.test(sch.properties[k]?.format||'')?d:d+'T00:00:00';
+    if(van)inp[van]=datum(van,TODAY);if(tot)inp[tot]=datum(tot,ymd(week));if(lim)inp[lim]=100;if(q&&(sch?.required||[]).includes(q))inp[q]='*';
     let p;try{p=await call(MS,'outlook_calendar_search',inp)}catch(e){return null}
     return msEvents(p)};
   const msTijd=v=>{const s=v&&typeof v==='object'?String(v.dateTime||v.date_time||''):String(v||'');const tz=v&&typeof v==='object'?String(v.timeZone||''):'';
@@ -473,10 +486,10 @@ async function loadLive(vers){
     if(!rij&&typeof p==='string'){/* platte tekst: blokken met een onderwerp en een begin- en eindtijd */
       rij=p.split(/\n\s*\n|\n-{3,}\n|\n(?=\s*(?:\d+[.)]\s|[-*]\s+\**(?:subject|onderwerp|title)))/i).map(b=>{
         const g=re=>{const m=b.match(re);return m?m[1].trim():''};
-        return{subject:g(/(?:subject|onderwerp|title|titel)\**\s*[:=]\s*\**([^\n]+)/i).replace(/\*+$/,''),start:g(/start[\w ]*\**\s*[:=]\s*\**([0-9T:\-+.Z ]{10,})/i),end:g(/end[\w ]*\**\s*[:=]\s*\**([0-9T:\-+.Z ]{10,})/i),
+        return{subject:g(/(?:subject|onderwerp|title|titel)\**\s*[:=]\s*\**([^\n]+)/i).replace(/\*+$/,''),start:g(/start[\w ]*\**\s*[:=]\s*\**([0-9T:\-+.Z ]{10,})/i),end:g(/end[\w ]*\**\s*[:=]\s*\**([0-9T:\-+.Z ]{10,})/i),isAllDay:/all\s?day\**\s*[:=]\s*\**true/i.test(b),
           showAs:g(/show\s?as\**\s*[:=]\s*\**(\w+)/i),isCancelled:/cancel+ed\**\s*[:=]\s*\**true/i.test(b),isOrganizer:/is\s?organizer\**\s*[:=]\s*\**true/i.test(b),isOnlineMeeting:/online\s?meeting\**\s*[:=]\s*\**true|teams\.microsoft\.com/i.test(b)}}).filter(x=>x.subject&&x.start&&x.end)}
     if(!rij||!rij.length)return null;
-    const ev=rij.filter(x=>!x.isCancelled&&!x.isAllDay).map(x=>({status:'confirmed',summary:String(x.subject||x.title||x.summary||''),
+    const ev=rij.filter(x=>!x.isCancelled&&!x.isAllDay&&/\d\d:\d\d/.test(String(x.start?.dateTime||x.start||x.startTime||x.start_time||''))).map(x=>({status:'confirmed',summary:String(x.subject||x.title||x.summary||''),
       start:{dateTime:msTijd(x.start||x.startTime||x.start_time).replace(' ','T')},end:{dateTime:msTijd(x.end||x.endTime||x.end_time).replace(' ','T')},
       conferenceUrl:x.onlineMeeting?.joinUrl||x.onlineMeetingUrl||(x.isOnlineMeeting?'online':''),
       organizer:{self:x.isOrganizer===true,email:x.organizer?.emailAddress?.address||x.organizer?.email||''},
@@ -490,7 +503,7 @@ async function loadLive(vers){
   D.koers.gelukt=inst('Gelukt als');D.taken=inst('Taken');
   const wr=inst('Weekreview').match(/^(\S+)\s+(\d{1,2}:\d\d)/);D.ritme.weekreview.dag=wr?wr[1]:'vrijdag';D.ritme.weekreview.tijd=wr?wr[2]:'15:00';
   const ch=inst('Challenge').match(/^(.*?),\s*van\s*(\d{4}-\d\d-\d\d)\s*tot\s*(\d{4}-\d\d-\d\d)/);
-  D.ritme.challenges=!ch?null:ch[1].split(/\s*\(\d+\)\s*/).map(s=>s.replace(/^[,;\s]+|[,;\s]+$/g,'')).filter(Boolean).map(w=>({wat:w,dag:Math.max(1,Math.min(1-dd(ch[2]),dd(ch[3])-dd(ch[2])+1)),van:dd(ch[3])-dd(ch[2])+1}));
+  D.ritme.challenges=!ch||dd(ch[3])<0?null:ch[1].split(/\s*\(\d+\)\s*/).map(s=>s.replace(/^[,;\s]+|[,;\s]+$/g,'')).filter(Boolean).map(w=>({wat:w,dag:Math.max(1,Math.min(1-dd(ch[2]),dd(ch[3])-dd(ch[2])+1)),van:dd(ch[3])-dd(ch[2])+1}));
   const vc=inst('Volgende challenge').match(/^(.*?),\s*van\s*(\d{4}-\d\d-\d\d)/);D.ritme.volgende=vc?{wat:vc[1],vanaf:dmy(vc[2])}:null;
   const start=(inst('Onboarding').match(/\d{4}-\d\d-\d\d/)||inst('Kennismaking').match(/\d{4}-\d\d-\d\d/)||[])[0];
   const km=inst('Kennismaking').match(/(\d)\s*van\s*4/);
@@ -522,7 +535,8 @@ async function loadLive(vers){
   const K=val(pk);if(!K)D.mis.pk=1;else D.ruimte.parkeer=K.filter(x=>x['date:Opnieuw bekijken:start']).sort((a,b)=>a['date:Opnieuw bekijken:start'].localeCompare(b['date:Opnieuw bekijken:start'])).slice(0,4).map(x=>{const d=dd(x['date:Opnieuw bekijken:start']);return{w:clean(x.Wat),terug:d<=7?'deze week':dmy(x['date:Opnieuw bekijken:start'])}});
   /* agenda: Google en Outlook samen; dubbele afspraken (zelfde titel en begintijd) één keer */
   const G=val(cal),O=await outlook().catch(()=>null);
-  const C=G||O?{events:[...(G?.events||[]),...(O?.events||[])].filter((e,i,a)=>a.findIndex(x=>x.summary===e.summary&&new Date(x.start?.dateTime).getTime()===new Date(e.start?.dateTime).getTime())===i)}:null;
+  const telt=e=>e.status!=='cancelled'&&e.start?.dateTime&&!(e.attendees||[]).some(a=>a.self&&a.responseStatus==='declined');
+  const C=G||O?{events:[...(G?.events||[]),...(O?.events||[])].filter(telt).filter((e,i,a)=>a.findIndex(x=>x.summary===e.summary&&new Date(x.start?.dateTime).getTime()===new Date(e.start?.dateTime).getTime())===i)}:null;
   D.basis=[].concat(G||!O?[['Google Agenda',G?1:0]]:[]).concat(O?[['Outlook',1]]:[]).concat([['Notion',notionOk?1:0]]).concat(D.basis_td?[['Todoist',1]]:[]);
   if(!C)D.mis.cal=1;else{
     const ev=(C.events||[]).filter(e=>e.status!=='cancelled'&&e.start?.dateTime&&!(e.attendees||[]).some(a=>a.self&&a.responseStatus==='declined'));
@@ -563,7 +577,7 @@ function render(D,live){
   $('kpis').innerHTML=[[IC.agenda,'#2848c9',ag.length,'afspraken',''],[IC.aanjou,'#2a0e2c',D.open.mij.length,'aan jou',''],[IC.wacht,'#74307a',D.open.wacht.length,'je wacht op',''],[IC.vrij,'#ffd23f',D.mis?.cal?'–':uur(vrij/60)+' u','nog vrij vandaag','vrij']].map(([i,k,b,s,c])=>`<div class="kpi ${c}">${ico(i,k)}<div><b>${esc(b)}</b><span class="lab">${esc(s)}</span></div></div>`).join('');
   $('dagstart').innerHTML=`<div class="head"><h4>Je dagstart</h4><small>uit je ochtendbriefing</small></div>${D.briefing.punten.length?`<ol>${D.briefing.punten.slice(0,3).map(p=>`<li>${esc(p)}</li>`).join('')}</ol>${D.briefing.punten.length>3?`<p class="dag" style="margin-top:14px">Verder</p><ul class="overig">${D.briefing.punten.slice(3).map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}`:'<p class="note">Nog geen dagstart gelogd.</p>'}`;
   const L=min('08:00'),R=min('18:00'),pc=m=>Math.max(0,Math.min(100,(m-L)/(R-L)*100));
-  $('b-vandaag').innerHTML=D.mis?.cal?ph('Je dag','Koppel Google Agenda, of Microsoft 365 voor Outlook, in Claude (Instellingen, Connectors). Dan zie je hier je afspraken en je vrije blokken.'):`<div class="head"><h3>Je dag</h3><small>8:00 tot 18:00</small></div>
+  $('b-vandaag').innerHTML=D.mis?.cal?ph('Je dag','Koppel Google Agenda, of Microsoft 365 voor Outlook, in Claude (Customize, dan Connectors). Dan zie je hier je afspraken en je vrije blokken.'):`<div class="head"><h3>Je dag</h3><small>8:00 tot 18:00</small></div>
     <div class="ruler" aria-hidden="true">${ag.map(e=>`<div class="blk ${e.ander||e.vrij?'lt':''}" style="left:${pc(min(e.s))}%;width:${pc(min(e.e))-pc(min(e.s))}%"></div>`).join('')}${NU>L&&NU<R?`<div class="now" style="left:${pc(NU)}%"></div>`:''}</div>
     <div class="hours" aria-hidden="true"><span>8</span><span>10</span><span>12</span><span>14</span><span>16</span><span>18</span></div>
     ${ag.length?`<ul class="agenda" style="margin-top:8px">${ag.map(e=>`<li class="${min(e.e)<NU?'past':''} ${e.ander||e.vrij?'free':''}"><div class="t">${esc(e.s)}</div><div class="ttl">${esc(e.t)}</div><div class="meta">${e.online?'<span class="chip">online</span>':''}${e.ander?'<span class="chip">van '+esc(e.ander)+'</span>':''}<span>tot ${esc(e.e)}</span></div></li>`).join('')}</ul>`:'<p class="note">Niets in je agenda vandaag. Ruimte.</p>'}`;
@@ -612,7 +626,6 @@ function render(D,live){
   $('bron').textContent=live?'Live uit je eigen koppelingen.':'De gegevens op deze pagina zijn verzonnen, als voorbeeld.';
 }
 
-(async()=>{try{const dk=await window.claude?.use?.('desktop');if(dk?.app?.dock)dk.app.dock.setIcon('data:image/png;base64,__ICOON__').catch(()=>{})}catch(e){}})();
 render(DEMO,false);
 const laad=vers=>{$('stamp').textContent='Koppelingen lezen…';return loadLive(vers).then(d=>{if(d)render(d,true);else $('stamp').textContent=''}).catch(e=>{$('stamp').textContent='';console.log(e)})};
 laad(false);
@@ -642,10 +655,6 @@ links.forEach(a=>a.addEventListener('click',e=>{const s=document.querySelector(a
 try{const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.setAttribute('aria-current',String(a.getAttribute('href')==='#'+en.target.id)));const act=links.find(a=>a.getAttribute('aria-current')==='true');if(act){const m=act.parentElement;if(act.offsetLeft<m.scrollLeft||act.offsetLeft+act.offsetWidth>m.scrollLeft+m.clientWidth)m.scrollTo({left:act.offsetLeft-16})}}})},{rootMargin:'-40% 0px -55% 0px'});
   document.querySelectorAll('section.band[id]').forEach(s=>io.observe(s))}catch(e){}
 
-/* het icoon van de app: het beeldmerk van Present (export uit het designsysteem) op een witte tegel */
-function appIcoon(){return new Promise(res=>{const img=new Image();img.onload=()=>{const c=document.createElement('canvas');c.width=c.height=256;const g=c.getContext('2d');
-  const r=56,w=256;g.fillStyle='#ffffff';g.beginPath();g.moveTo(r,0);g.arcTo(w,0,w,w,r);g.arcTo(w,w,0,w,r);g.arcTo(0,w,0,0,r);g.arcTo(0,0,w,0,r);g.closePath();g.fill();
-  g.drawImage(img,40,40,176,176);res(c.toDataURL('image/png'))};img.onerror=()=>res(null);img.src='data:image/png;base64,__BEELDMERK__'})}
 
 /* het app-icoon, kant-en-klaar: beeldmerk op een witte tegel van 256 px */
 const ICOON='data:image/png;base64,__ICOON__';
