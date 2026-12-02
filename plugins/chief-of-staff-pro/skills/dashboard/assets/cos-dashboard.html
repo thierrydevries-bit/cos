@@ -299,6 +299,9 @@ const IC={
 };
 const ico=(svg,kleur,s)=>`<span class="icoon" style="--k:${kleur}${s?`;--s:${s}px`:''}" aria-hidden="true">${svg}</span>`;
 
+/* ---------- challenges als voorbeeld: in de voorbeelddata, en live tot de eerste weekreview ---------- */
+const SUGGESTIES=[{wat:'Elke dag een half uur lezen',dag:2,van:7,voorbeeld:1},{wat:'Elke dag een wandeling van twintig minuten, zonder telefoon',dag:2,van:7,voorbeeld:1}];
+
 /* ---------- voorbeelddata (verzonnen). Live vervangt loadLive() dit object, met dezelfde vorm. ---------- */
 const DEMO={
   naam:'Sanne',
@@ -316,8 +319,8 @@ const DEMO={
     inrichting:{dag:9,van:21,stappen:[['Spelregels en geheugen',1],['Ochtendbriefing',1],['Kennismaking, 3 van 4 blokken',0],['Eerste weekreview',0],['Inboxronde',0]]}},
   ritme:{weekreview:{dag:'vrijdag',tijd:'15:00',laatst:'vrijdag 27 november',besluiten:['Vrijdagmiddag blijft vrij voor nieuw werk','Nee tegen een tweede workshop in december'],inzichten:['Ochtenden zonder afspraken leveren het meeste op','Offertes blijven het langst liggen: er komt een vast blok voor']},
     dagen:[2,1,1,0,1,2,1,1,1,1],
-    challenges:[{wat:'Elke dag een half uur lezen',dag:2,van:7},{wat:'Elke dag een wandeling van twintig minuten, zonder telefoon',dag:2,van:7}],
-    volgende:{wat:'Elke ochtend tien minuten je dag plannen',vanaf:'7 dec'}},
+    challenges:SUGGESTIES,
+    volgende:{wat:'Elke ochtend tien minuten je dag plannen',vanaf:'7 dec',voorbeeld:1}},
   ruimte:{week:[{d:'di',u:1,nu:1},{d:'wo',u:4},{d:'do',u:4},{d:'vr',u:3},{d:'ma',u:2.5}],
     parkeer:[{w:'Cursus fotografie uitzoeken',terug:'deze week'},{w:'Nieuwe fiets voor woon-werk',terug:'januari'}]},
   probeer:[
@@ -419,7 +422,7 @@ function renderOpen(D){
 document.addEventListener('click',e=>{const b=e.target.closest('[data-maat]');if(!b)return;MAAT=b.dataset.maat;try{localStorage.setItem('present-maat',MAAT)}catch(x){}if(HUIDIG)renderOpen(HUIDIG)});
 
 /* ---------- live: leest met de koppelingen van wie kijkt. Zoekt op de vaste namen uit de plug-in. ---------- */
-const NOTION='Notion',CAL='Google Calendar',TODO='Todoist';
+const NOTION='Notion',CAL='Google Calendar',TODO='Todoist',MS='Microsoft 365';
 const pad=n=>String(n).padStart(2,'0'),ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 const TODAY=ymd(now),dd=s=>s?Math.round((new Date(s.slice(0,10)+'T12:00:00')-new Date(TODAY+'T12:00:00'))/864e5):null;
 const clean=s=>String(s??'').replace(/<br\s*\/?>/g,'\n').replace(/<[^>]+>/g,'').replace(/\*\*/g,'').replace(/\\([|:_&\[\]])/g,'$1').trim();
@@ -449,6 +452,37 @@ async function loadLive(vers){
     call(CAL,'list_events',{startTime:TODAY+'T00:00:00',endTime:ymd(week)+'T00:00:00',orderBy:'startTime',pageSize:250}),profielNaam(),
     call(TODO,'find-tasks-by-date',{startDate:'today',limit:50})]);
   const val=x=>x.status==='fulfilled'?x.value:null;
+  /* Outlook via Microsoft 365, naast Google Agenda. Het invoerschema van outlook_calendar_search is niet gepubliceerd: het dashboard leest het met describeTool en vult de datumvelden.
+     Het antwoord mag Graph-achtige JSON zijn of platte tekst; beide worden omgezet naar de vorm van Google. Nog niet getest met een echt Outlook-account. */
+  const outlook=async()=>{
+    const schema=async()=>{try{return (await mcp.describeTool(MS,'outlook_calendar_search'))?.inputSchema||null}catch(e){return null}};
+    let sch=await schema();
+    if(!sch){try{await call(MS,'outlook_calendar_search',{})}catch(e){if(['server_not_connected','needs_reauth','not_in_manifest','blocked_by_policy','approval_required','not_granted','capability_disabled'].includes(e?.code))return null}sch=await schema()}
+    const props=Object.keys(sch?.properties||{}),pick=re=>props.find(k=>re.test(k)),inp={};
+    const van=pick(/start|after|from|begin|min/i),tot=pick(/end|before|until|^to$|max(?!_?results)/i),q=pick(/^(query|q|search|keyword|keywords|text)$/i),lim=pick(/limit|top|count|size|results/i);
+    if(van)inp[van]=TODAY+'T00:00:00';if(tot)inp[tot]=ymd(week)+'T00:00:00';if(q&&(sch?.required||[]).includes(q))inp[q]='*';if(lim)inp[lim]=100;
+    let p;try{p=await call(MS,'outlook_calendar_search',inp)}catch(e){return null}
+    return msEvents(p)};
+  const msTijd=v=>{const s=v&&typeof v==='object'?String(v.dateTime||v.date_time||''):String(v||'');const tz=v&&typeof v==='object'?String(v.timeZone||''):'';
+    return s&&/^\d{4}-\d\d-\d\dT\d\d:\d\d/.test(s)&&!/(z|[+-]\d\d:?\d\d)$/i.test(s)&&/^utc$/i.test(tz)?s.replace(/\.\d+$/,'')+'Z':s.replace(/(\.\d{3})\d+/,'$1')};
+  const msEvents=p=>{
+    if(typeof p==='string'){try{p=JSON.parse(p)}catch(e){}}
+    const isEv=x=>x&&typeof x==='object'&&(x.subject||x.title||x.summary)&&(x.start||x.startTime||x.start_time);
+    const lijst=(o,d=0)=>{if(!o||d>4)return null;if(Array.isArray(o))return o.some(isEv)?o:null;if(typeof o==='object'){for(const v of Object.values(o)){const r=lijst(v,d+1);if(r)return r}}return null};
+    let rij=lijst(p);
+    if(!rij&&typeof p==='string'){/* platte tekst: blokken met een onderwerp en een begin- en eindtijd */
+      rij=p.split(/\n\s*\n|\n-{3,}\n|\n(?=\s*(?:\d+[.)]\s|[-*]\s+\**(?:subject|onderwerp|title)))/i).map(b=>{
+        const g=re=>{const m=b.match(re);return m?m[1].trim():''};
+        return{subject:g(/(?:subject|onderwerp|title|titel)\**\s*[:=]\s*\**([^\n]+)/i).replace(/\*+$/,''),start:g(/start[\w ]*\**\s*[:=]\s*\**([0-9T:\-+.Z ]{10,})/i),end:g(/end[\w ]*\**\s*[:=]\s*\**([0-9T:\-+.Z ]{10,})/i),
+          showAs:g(/show\s?as\**\s*[:=]\s*\**(\w+)/i),isCancelled:/cancel+ed\**\s*[:=]\s*\**true/i.test(b),isOrganizer:/is\s?organizer\**\s*[:=]\s*\**true/i.test(b),isOnlineMeeting:/online\s?meeting\**\s*[:=]\s*\**true|teams\.microsoft\.com/i.test(b)}}).filter(x=>x.subject&&x.start&&x.end)}
+    if(!rij||!rij.length)return null;
+    const ev=rij.filter(x=>!x.isCancelled&&!x.isAllDay).map(x=>({status:'confirmed',summary:String(x.subject||x.title||x.summary||''),
+      start:{dateTime:msTijd(x.start||x.startTime||x.start_time).replace(' ','T')},end:{dateTime:msTijd(x.end||x.endTime||x.end_time).replace(' ','T')},
+      conferenceUrl:x.onlineMeeting?.joinUrl||x.onlineMeetingUrl||(x.isOnlineMeeting?'online':''),
+      organizer:{self:x.isOrganizer===true,email:x.organizer?.emailAddress?.address||x.organizer?.email||''},
+      transparency:/^free$/i.test(x.showAs||'')?'transparent':'opaque',
+      attendees:x.responseStatus?.response==='declined'?[{self:true,responseStatus:'declined'}]:[]})).filter(e=>!isNaN(new Date(e.start.dateTime))&&!isNaN(new Date(e.end.dateTime)));
+    return ev.length?{events:ev}:null};
   const notionOk=[tz,pr,br,pk,sp].some(x=>x.status==='fulfilled');
   /* Spelregels: Instellingen */
   const S=val(sp)||'';const inst=k=>{const m=S.match(new RegExp('^[\\s>*-]*\\**'+k+'\\**\\s*:\\s*\\**\\s*(.+)$','mi'));const v=m?clean(m[1]):'';return /^\[/.test(v)?'':v};
@@ -456,7 +490,7 @@ async function loadLive(vers){
   D.koers.gelukt=inst('Gelukt als');D.taken=inst('Taken');
   const wr=inst('Weekreview').match(/^(\S+)\s+(\d{1,2}:\d\d)/);D.ritme.weekreview.dag=wr?wr[1]:'vrijdag';D.ritme.weekreview.tijd=wr?wr[2]:'15:00';
   const ch=inst('Challenge').match(/^(.*?),\s*van\s*(\d{4}-\d\d-\d\d)\s*tot\s*(\d{4}-\d\d-\d\d)/);
-  D.ritme.challenges=ch?ch[1].split(/\s*\(\d+\)\s*/).map(s=>s.replace(/^[,;\s]+|[,;\s]+$/g,'')).filter(Boolean).map(w=>({wat:w,dag:Math.max(1,Math.min(1-dd(ch[2]),dd(ch[3])-dd(ch[2])+1)),van:dd(ch[3])-dd(ch[2])+1})):[];
+  D.ritme.challenges=!ch?null:ch[1].split(/\s*\(\d+\)\s*/).map(s=>s.replace(/^[,;\s]+|[,;\s]+$/g,'')).filter(Boolean).map(w=>({wat:w,dag:Math.max(1,Math.min(1-dd(ch[2]),dd(ch[3])-dd(ch[2])+1)),van:dd(ch[3])-dd(ch[2])+1}));
   const vc=inst('Volgende challenge').match(/^(.*?),\s*van\s*(\d{4}-\d\d-\d\d)/);D.ritme.volgende=vc?{wat:vc[1],vanaf:dmy(vc[2])}:null;
   const start=(inst('Onboarding').match(/\d{4}-\d\d-\d\d/)||inst('Kennismaking').match(/\d{4}-\d\d-\d\d/)||[])[0];
   const km=inst('Kennismaking').match(/(\d)\s*van\s*4/);
@@ -483,9 +517,13 @@ async function loadLive(vers){
     D.ritme.weekreview.punten=(!D.ritme.weekreview.besluiten.length&&!D.ritme.weekreview.inzichten.length)?wl.slice(0,4):[];
     D.koers.inrichting={dag:start?Math.min(21,1-dd(start)):null,van:21,stappen:[['Spelregels en geheugen',S?1:0],['Ochtendbriefing',och.length?1:0],[`Kennismaking, ${km?km[1]:0} van 4 blokken`,km&&km[1]==='4'?1:0],['Eerste weekreview',wk.length?1:0],['Inboxronde',/maandelijks/i.test(inst('Inboxronde'))?1:0]]};
   }
+  /* challenges: de echte uit de Instellingen; zonder challenge en zonder weekreview twee suggesties, na de eerste weekreview niets */
+  if(!D.ritme.challenges){const wkGedaan=(B||[]).some(x=>x.Soort==='Weekreview');D.ritme.challenges=wkGedaan?[]:JSON.parse(JSON.stringify(SUGGESTIES))}
   const K=val(pk);if(!K)D.mis.pk=1;else D.ruimte.parkeer=K.filter(x=>x['date:Opnieuw bekijken:start']).sort((a,b)=>a['date:Opnieuw bekijken:start'].localeCompare(b['date:Opnieuw bekijken:start'])).slice(0,4).map(x=>{const d=dd(x['date:Opnieuw bekijken:start']);return{w:clean(x.Wat),terug:d<=7?'deze week':dmy(x['date:Opnieuw bekijken:start'])}});
-  const C=val(cal);
-  D.basis=[['Google Agenda',C?1:0],['Notion',notionOk?1:0]].concat(D.basis_td?[['Todoist',1]]:[]);
+  /* agenda: Google en Outlook samen; dubbele afspraken (zelfde titel en begintijd) één keer */
+  const G=val(cal),O=await outlook().catch(()=>null);
+  const C=G||O?{events:[...(G?.events||[]),...(O?.events||[])].filter((e,i,a)=>a.findIndex(x=>x.summary===e.summary&&new Date(x.start?.dateTime).getTime()===new Date(e.start?.dateTime).getTime())===i)}:null;
+  D.basis=[].concat(G||!O?[['Google Agenda',G?1:0]]:[]).concat(O?[['Outlook',1]]:[]).concat([['Notion',notionOk?1:0]]).concat(D.basis_td?[['Todoist',1]]:[]);
   if(!C)D.mis.cal=1;else{
     const ev=(C.events||[]).filter(e=>e.status!=='cancelled'&&e.start?.dateTime&&!(e.attendees||[]).some(a=>a.self&&a.responseStatus==='declined'));
     const op=d=>ev.filter(e=>ymd(new Date(e.start.dateTime))===d);
@@ -525,7 +563,7 @@ function render(D,live){
   $('kpis').innerHTML=[[IC.agenda,'#2848c9',ag.length,'afspraken',''],[IC.aanjou,'#2a0e2c',D.open.mij.length,'aan jou',''],[IC.wacht,'#74307a',D.open.wacht.length,'je wacht op',''],[IC.vrij,'#ffd23f',D.mis?.cal?'–':uur(vrij/60)+' u','nog vrij vandaag','vrij']].map(([i,k,b,s,c])=>`<div class="kpi ${c}">${ico(i,k)}<div><b>${esc(b)}</b><span class="lab">${esc(s)}</span></div></div>`).join('');
   $('dagstart').innerHTML=`<div class="head"><h4>Je dagstart</h4><small>uit je ochtendbriefing</small></div>${D.briefing.punten.length?`<ol>${D.briefing.punten.slice(0,3).map(p=>`<li>${esc(p)}</li>`).join('')}</ol>${D.briefing.punten.length>3?`<p class="dag" style="margin-top:14px">Verder</p><ul class="overig">${D.briefing.punten.slice(3).map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}`:'<p class="note">Nog geen dagstart gelogd.</p>'}`;
   const L=min('08:00'),R=min('18:00'),pc=m=>Math.max(0,Math.min(100,(m-L)/(R-L)*100));
-  $('b-vandaag').innerHTML=D.mis?.cal?ph('Je dag','Koppel Google Agenda in Claude (Instellingen, Connectors). Dan zie je hier je afspraken en je vrije blokken.'):`<div class="head"><h3>Je dag</h3><small>8:00 tot 18:00</small></div>
+  $('b-vandaag').innerHTML=D.mis?.cal?ph('Je dag','Koppel Google Agenda, of Microsoft 365 voor Outlook, in Claude (Instellingen, Connectors). Dan zie je hier je afspraken en je vrije blokken.'):`<div class="head"><h3>Je dag</h3><small>8:00 tot 18:00</small></div>
     <div class="ruler" aria-hidden="true">${ag.map(e=>`<div class="blk ${e.ander||e.vrij?'lt':''}" style="left:${pc(min(e.s))}%;width:${pc(min(e.e))-pc(min(e.s))}%"></div>`).join('')}${NU>L&&NU<R?`<div class="now" style="left:${pc(NU)}%"></div>`:''}</div>
     <div class="hours" aria-hidden="true"><span>8</span><span>10</span><span>12</span><span>14</span><span>16</span><span>18</span></div>
     ${ag.length?`<ul class="agenda" style="margin-top:8px">${ag.map(e=>`<li class="${min(e.e)<NU?'past':''} ${e.ander||e.vrij?'free':''}"><div class="t">${esc(e.s)}</div><div class="ttl">${esc(e.t)}</div><div class="meta">${e.online?'<span class="chip">online</span>':''}${e.ander?'<span class="chip">van '+esc(e.ander)+'</span>':''}<span>tot ${esc(e.e)}</span></div></li>`).join('')}</ul>`:'<p class="note">Niets in je agenda vandaag. Ruimte.</p>'}`;
@@ -552,8 +590,8 @@ function render(D,live){
       ${w.laatst?`<p class="note">Uit je laatste weekreview, ${esc(w.laatst)}:</p>${rijtje('Besluiten',w.besluiten)}${rijtje('Inzichten',w.inzichten)}${rijtje('Punten',w.punten)}`:'<p class="note">Nog geen weekreview gedaan. Je eerste staat vrijdag in je agenda.</p>'}</div>
     <div class="card">${D.mis?.br?ph('Je dagstart','Nog geen Briefinglog gevonden.'):`<p class="lbl" style="margin:0">Je dagstart, laatste tien</p><div class="dots">${r.dagen.map((v,i)=>`<span class="dot ${cls[v]}" title="${['niet gebruikt','gebruikt zonder aanpassing','aangepast'][v]}">${i+1}</span>`).join('')}</div>
       <p class="note">${op} keer op rij gebruikt zonder aanpassing. Geel is goed zo, oranje is aangepast.</p>`}</div>
-    <div class="card"><p class="lbl" style="margin:0">${cs.length>1?'Challenges deze week':'Challenge van de week'}</p>${cs.length?cs.map(c=>`<div class="chl"><p class="quote" style="font-size:clamp(22px,2vw,26px)">${esc(c.wat)}</p><div class="bar1"><i style="width:${c.dag/c.van*100}%"></i></div><p class="note" style="margin-top:6px">Dag ${c.dag} van ${c.van}</p></div>`).join(''):`<p class="note">Nog geen challenge. Kies één kleine gewoonte voor een week.</p><div class="zeg" style="margin-top:10px">Challenge accepted: elke dag om half zes mijn laptop dicht.</div>`}
-      ${r.volgende?`<p class="dag" style="margin-top:16px">Hierna, vanaf ${esc(r.volgende.vanaf)}</p><p style="margin:0;font-size:15px;line-height:1.45">${esc(r.volgende.wat)}</p>`:''}</div>`;
+    <div class="card"><p class="lbl" style="margin:0">${cs.length>1?'Challenges deze week':'Challenge van de week'}</p>${cs.length?cs.map(c=>`<div class="chl">${c.voorbeeld?'<span class="chip geel">Voorbeeld</span>':''}<p class="quote" style="font-size:clamp(22px,2vw,26px)">${esc(c.wat)}</p>${c.voorbeeld?'':`<div class="bar1"><i style="width:${c.dag/c.van*100}%"></i></div><p class="note" style="margin-top:6px">Dag ${c.dag} van ${c.van}</p>`}</div>`).join('')+(cs.some(c=>c.voorbeeld)?'<p class="note">Een suggestie. Zet een challenge aan in je weekreview.</p>':''):`<p class="note">Geen challenge deze week. Zin in iets nieuws? Zeg in Claude: "challenge accepted".</p>`}
+      ${r.volgende?`<p class="dag" style="margin-top:16px">Hierna, vanaf ${esc(r.volgende.vanaf)}${r.volgende.voorbeeld?' · voorbeeld':''}</p><p style="margin:0;font-size:15px;line-height:1.45">${esc(r.volgende.wat)}</p>`:''}</div>`;
 
   /* 5 ruimte: het anker met de vrije uren, in de ringen */
   const wk=D.ruimte.week||[],totW=wk.reduce((s,x)=>s+x.u,0),mx=Math.max(...wk.map(x=>x.u),1);
