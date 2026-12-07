@@ -36,7 +36,7 @@ claude plugin install chief-of-staff-and-stuff@thierrydevries
 
 **Bijwerken:** met **Sync automatically** aan komt een nieuwe versie vanzelf binnen. Gebeurt dat niet, verwijder dan de marketplace, sluit Claude af en voeg hem opnieuw toe. Je geheugen in Notion of Google Drive blijft gewoon staan.
 
-**Kosten:** de plug-in is gratis. Voor de dagelijkse briefing, de weekreview en de Inboxronde (geplande taken) heb je een betaald Claude-plan nodig, zoals Pro.
+**Kosten:** de plug-in hoort bij Relax en Mindful, zie [getpresent.nl](https://getpresent.nl/). Voor de dagelijkse briefing, de weekreview en de Inboxronde (geplande taken) heb je een betaald Claude-plan nodig, zoals Pro.
 
 **Connectoren:** mail en agenda via Google (Gmail en Google Calendar) of Microsoft 365. Bij Microsoft 365 met een zakelijk account geeft de beheerder van dat account eenmalig akkoord. Een persoonlijk account, zoals een @outlook.com- of @hotmail.com-adres, is nog niet getest met deze plug-in. Bestanden via Google Drive of Dropbox. Kies je Google Drive als geheugen, klik dan op **Customize**, dan **Connectors**, en zet ook **Google Docs** en **Google Sheets** aan. Andere tools, zoals Trello, Pipedrive of Canva, kun je daar zelf toevoegen.
 
@@ -44,7 +44,7 @@ claude plugin install chief-of-staff-and-stuff@thierrydevries
 
 ## Gebruiken
 
-1. Voeg de plug-in toe en klik op het tabblad **Connectors** van de plug-in op **Connect** bij je mail, agenda en Notion (of Google Drive). Ze verschijnen daarna ook onder **Customize**, dan **Connectors**.
+1. Voeg de plug-in toe en klik op het tabblad **Connectors** van de plug-in op **Connect** bij je mail, agenda en Notion (of Google Drive). Ze verschijnen daarna ook onder **Customize**, dan **Connectors**. Vergeten? Dan helpt `/inrichten` je er als eerste mee, in de chat.
 2. Typ `/` in een nieuwe chat en kies **inrichten**, of zeg "richt mijn chief of staff in". Open de [startpagina](https://getpresent.nl/starten/) ernaast: daar staat de checklist voor de stappen buiten de chat. Reken op een uur.
 3. De drie geplande taken (de ochtendbriefing, de weekreview en de Inboxronde) plant hij na je ja zelf in. Kan dat niet in jouw Claude, dan geeft hij ze je om zelf te plannen.
 4. Reageer de eerste twee weken op elke briefing. Daar leert hij van.

@@ -42,7 +42,7 @@ Lees elke ochtend af wat er met de vorige briefing gebeurde.
 | Punt twee briefings genegeerd | Niets veranderd in register of thread | Kandidaat voor het nee-voorstel |
 | "Parkeer" of "klaar" gezegd | Register of Parkeerplaats gewijzigd | Bevestiging van je keuze |
 
-Een impliciet signaal wordt pas een regelvoorstel als het minstens twee keer voorkomt.
+Een impliciet signaal wordt pas een regelvoorstel als het in drie verschillende weken voorkomt. Eén drukke week is geen patroon.
 
 ## Regels vastleggen
 
@@ -50,6 +50,7 @@ Een impliciet signaal wordt pas een regelvoorstel als het minstens twee keer voo
 - Regelvoorstellen verzamel je uit *Geleerde regel* van de week. In de weekreview leg je er hooguit drie voor, met bewijs: welke dagen, wat er gebeurde.
 - Keurt de gebruiker een voorstel goed, zet het dan onder Geleerd in de Spelregels, met datum, en verhoog het versienummer (v0.1 wordt v0.2).
 - Wijst de gebruiker het af, noteer dat in de entry, zodat je het niet opnieuw voorstelt.
+- **Een patroon één keer.** Een patroon leg je één keer voor, in de weekreview. Kijk eerst in de entries met Soort Weekreview in het Briefinglog of het er al stond. Stond het er, dan niet opnieuw, ook niet als er geen antwoord kwam. In de ochtendbriefing noem je geen patronen.
 - Regels onder Geleerd winnen van de skill. Spreken twee geleerde regels elkaar tegen, leg dat voor in de weekreview.
 
 ## De stand

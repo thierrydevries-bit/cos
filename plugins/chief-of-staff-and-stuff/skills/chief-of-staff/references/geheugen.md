@@ -77,6 +77,7 @@ Domeinen:        Klanten, Sales, Eigen ontwikkeling, Administratie, Privé (je a
 Niet openen:     [omgevingen, links en bijlagen, bijv. SharePoint en Teams van opdrachtgevers]
 Alleen kop:      [afzenders of domeinen waarvan alleen onderwerp, afzender en datum gelezen worden]
 Zonder onderwerp: [afzenders of domeinen waarvan ook het onderwerp niet getoond of bewaard wordt, met de naam die je gebruikt, bijv. "mail van de praktijk"]
+Training:        [uit (JJJJ-MM-DD) / aan of onbekend (JJJJ-MM-DD). Help improve Claude bij Settings, Privacy. Een advies, geen eis]
 Afgerond:        [opdrachten die klaar zijn; alleen een openstaande betaling telt nog]
 Schrijfstijl zakelijk:    [één zin, of: zie voorbeelden hieronder]
 Schrijfstijl persoonlijk: [één zin, of: zie voorbeelden hieronder]

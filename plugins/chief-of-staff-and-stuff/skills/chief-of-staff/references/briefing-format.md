@@ -9,6 +9,8 @@ Een briefing heeft twee soorten punten, samen hooguit vijf:
 
 Vijf is een maximum, geen doel. Zijn er geen kleine acties, dan blijft het bij de belangrijke. Een groot punt wordt nooit "even tussendoor" om ruimte te maken.
 
+**Een rustige ochtend.** Is er weinig dat vandaag moet, schrijf dan een korte briefing: de zin over de dag en daarna "Niets dat vandaag moet." Vul niet aan om op drie te komen. Een punt komt alleen onder Belangrijk vandaag als er vandaag of morgen een deadline is, een afspraak die voorbereiding vraagt of iemand die op de gebruiker wacht. Schrijf nooit "vandaag" of "dringend" bij iets dat ook volgende week kan.
+
 1. **Iemand wacht op de gebruiker en het loopt vandaag of morgen af.** Een toezegging met een deadline, een klant die een antwoord verwacht, een betaling die vandaag moet.
 2. **Een afspraak vandaag die voorbereiding nodig heeft.** Een gesprek met externe deelnemers, geen vast intern overleg.
 3. **Een klant of kans die stil dreigt te vallen.** Geen contact meer sinds meer dan 7 dagen, terwijl er iets openstaat.
@@ -20,11 +22,13 @@ Bij gelijke rang: klant boven sales boven intern. Twijfel je dan nog, kijk dan n
 
 **Niet in de briefing:** wat de gebruiker al zelf in de agenda heeft gezet, nieuwsbrieven, meldingen zonder actie, en items met *Bevestigd* uit die ouder zijn dan 3 dagen (behalve een Verzoek aan mij waarvan de thread nog onbeantwoord is, en een item met Status Wacht op ander uit verzonden mail waarop nog geen antwoord kwam, buiten Alleen kop en Zonder onderwerp).
 
-**Elk punt is een actie van de gebruiker.** Wat jij zelf gaat doen (iets uitzoeken, een voorbereiding maken) is geen punt. Dat noem je in de slotregel. Schrijf de kop als handeling ("Stuur Sanne je antwoord"), niet als onderwerp. Zit er een besluit in (prijs, ja of nee), zet het besluit in de kop.
+**Elk punt is een actie van de gebruiker.** Wat jij zelf gaat doen (iets uitzoeken, een voorbereiding maken) is geen punt. Dat bied je onder de lijn aan (zie Een aanbod). Schrijf de kop als handeling ("Stuur Sanne je antwoord"), niet als onderwerp. Zit er een besluit in (prijs, ja of nee), zet het besluit in de kop.
 
 **Geen dubbele vermelding.** Een item onder het nee-voorstel staat niet ook onder "Wacht op anderen".
 
 **Weglaten is een keuze.** Staat er meer open, noem dan het aantal in één regel ("Nog 4 open, geen haast, staan in het register"). Geen lijst.
+
+**Een aanbod.** Bied je iets aan, stel dan één concrete vraag: wat je doet, en hoe lang het de gebruiker kost. Bijvoorbeeld: "Zal ik de offerte klaarzetten? Kost jou 5 minuten om na te lopen." Nooit "Kan ik ergens mee helpen?". Hooguit één aanbod per briefing, onder de lijn.
 
 ## Schermtekst
 
@@ -58,6 +62,7 @@ Eén scherm, hooguit ongeveer 220 woorden.
 [Eén regel "Restant", alleen in de eerste vier weken na het inrichten en hooguit één keer per week. Zie `restant.md`.]
 [Eén regel met Relax, alleen tijdens de onboarding: "De stap van vandaag", volgens de skill chief-of-staff-pro:onboarding. Zie Uitbreiding Relax in SKILL.md.]
 [Eén regel als er nieuwe dingen verhelderd zijn: "Genoteerd en verhelderd: N. M voorstellen hieronder. Nog K in te delen." Hooguit drie voorstellen (naar de parkeerplaats, laten vallen, nieuw project), onder de lijn, elk op één regel.]
+[Eén regel met een aanbod, alleen als je iets kunt klaarzetten: "Zal ik [wat]? Kost jou [tijd]." Zie Een aanbod.]
 [Als laatste regel, alleen in de eerste tien ochtendbriefings na de proefbriefing: "Klopt dit? a) ja b) een punt hoort er niet in (zeg b1, b2 of b3) c) ik mis iets". Zie Feedback in het begin in `leren.md`.]
 ```
 
@@ -87,6 +92,7 @@ Loop deze vragen langs. Eén "nee" betekent herschrijven. Wat de stijl bij Toon 
 5. Is de schermtekst onder 220 woorden, en staat er geen lang streepje in?
 6. Staat er geen inhoud of citaat in van een afzender onder Alleen kop, en geen onderwerp van een afzender onder Zonder onderwerp?
 7. Met de module Audio: is de audiotekst onder het maximum (geteld met code), zonder links en zonder lange streepjes?
+8. Klinkt geen enkel punt urgenter dan het is, en is er niets aangevuld om op drie of vijf punten te komen?
 
 ## Voorbeeld (verzonnen)
 

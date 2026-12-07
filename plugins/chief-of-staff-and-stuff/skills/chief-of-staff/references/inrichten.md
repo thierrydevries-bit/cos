@@ -1,12 +1,26 @@
 # Inrichten
 
-Eenmalig, of als de Spelregels ontbreken. Alleen in een gesprek met de gebruiker, nooit in een geplande run. Doel: een werkende chief of staff die de gebruiker kent. Reken op een uur. Eerst acht klikvragen over de gebruiker zelf, dan privacy, de koppelingen en de scan, en daarna meteen een proefbriefing: de gebruiker kan direct beginnen. Na de proefbriefing volgt de rest van de start van de kennismaking, tot het stoppunt (`kennismaking.md`). Al het andere komt later, via de weekreview. Maak niets aan voordat de gebruiker de vragen heeft beantwoord.
+Eenmalig, of als de Spelregels ontbreken. Alleen in een gesprek met de gebruiker, nooit in een geplande run. Doel: een werkende chief of staff die de gebruiker kent. Reken op een uur. Eerst kijk je of mail, agenda en geheugen gekoppeld zijn, en laat je wat ontbreekt meteen in de chat aanzetten. Dan acht klikvragen over de gebruiker zelf, dan privacy, de rest van de koppelingen en de scan, en daarna meteen een proefbriefing: de gebruiker kan direct beginnen. Na de proefbriefing volgt de rest van de start van de kennismaking, tot het stoppunt (`kennismaking.md`). Al het andere komt later, via de weekreview. Maak niets aan voordat de gebruiker de vragen heeft beantwoord.
 
 Knoppen in Claude zijn Engels. Noem ze letterlijk en vet, met de weg erheen: klik op **Customize**, dan **Connectors**. Bedoel je het blok Instellingen in de Spelregels, zeg dan "het blok Instellingen in je Spelregels", zodat het niet verward wordt met **Settings** van Claude.
 
-Stap 1 staat alleen. Stap 1b stel je vraag voor vraag. Stap 2 krijgt een eigen bericht. Stap 3 en 3b gaan samen, als de koppelingen werken en er één agenda is. Stap 3c, stap 3d en stap 4 krijgen elk een eigen bericht.
+Stap 0a staat alleen, en alleen als er iets ontbreekt. Stap 1 staat alleen. Stap 1b stel je vraag voor vraag. Stap 2 begint met één klikvraag en krijgt daarna een eigen bericht. Stap 3 en 3b gaan samen, als de koppelingen werken en er één agenda is. Stap 3c, stap 3d en stap 4 krijgen elk een eigen bericht.
 
 Is er een startpakket (stap 0b), dan vraag je in stap 1b, 2, 3b, 3c, 4 en 8b alleen wat er nog ontbreekt.
+
+## 0a. Eerst koppelen
+
+Kijk, zonder iets te vragen, welke koppelingen al werken. Lees één ding uit elke koppeling die aan staat: de onderwerpregel van de laatste mail, de afspraken van vandaag, één zoekopdracht in Notion of Google Drive. Nodig zijn mail, agenda en een plek voor het geheugen. Notion werkt het best.
+
+- **Alles werkt:** zeg er niets over en ga door met stap 0.
+- **Er ontbreekt iets:** dan is dit je eerste bericht, nog voor de uitleg van stap 1. Zeg in hooguit twee zinnen wat ontbreekt en waarom: zonder mail en agenda is er geen briefing, zonder geheugen geen lijst met toezeggingen. Laat het daarna in deze chat aanzetten:
+  - Kun je in de chat een koppeling voorstellen met een knop om te verbinden, doe dat dan voor elke koppeling die ontbreekt: Gmail en Google Calendar of Microsoft 365, en Notion.
+  - Kan dat niet, geef dan de weg in de chat zelf: "Klik op **+** onder in de chat, dan **Connectors**, en zet [naam] aan. Staat hij er nog niet bij, kies dan de connector uit de lijst en klik op **Connect**."
+  - Sluit af met: "Zeg 'klaar' als het staat. Dan kijk ik of het werkt."
+- **Na "klaar":** kijk opnieuw. Werkt het, zeg dat in één regel en ga door met stap 0. Werkt het nog niet, zeg wat je ziet en geef de weg nog één keer.
+- **Wil de gebruiker eerst verder zonder,** dan mag dat. Zeg in één zin wat dan nog niet werkt. In stap 3 kom je erop terug. Zonder mail én agenda stopt het inrichten in stap 3.
+
+Werk met wat de gebruiker al heeft: Google of Microsoft, Notion of Google Drive. Laat niemand van tool wisselen.
 
 ## 0. Bestaat er al iets?
 
@@ -43,7 +57,7 @@ Staat er `[AANVULLEN]` of is een kopje leeg, dan is dat een gat. Laat in één b
 
 Begin met deze tekst, met de link klikbaar:
 
-"Fijn dat je er bent. Open [de startpagina](https://getpresent.nl/starten/) naast deze chat: daar staat de checklist. Even de woorden. De plug-in is het pakket dat je net hebt toegevoegd. De skills zijn wat ik kan, zoals de briefing en de weekreview. De connectoren zijn waar ik bij mag, zoals je mail en je agenda. Ik leer van je reacties, en je kunt later meer toevoegen. Reken op een uur: hoe meer je er nu in stopt, hoe meer je eruit haalt. We beginnen met acht klikvragen over jou, in vier korte blokken: wie je bent, hoe je beslist, wat goed werk is en wat je nooit wilt zien. Dat kost een paar minuten. Daarna de privacy, en dan koppelen we je mail en je agenda."
+"Fijn dat je er bent. Open [de startpagina](https://getpresent.nl/starten/) naast deze chat: daar staat de checklist. Even de woorden. De plug-in is het pakket dat je net hebt toegevoegd. De skills zijn wat ik kan, zoals de briefing en de weekreview. De connectoren zijn waar ik bij mag, zoals je mail en je agenda. Ik leer van je reacties, en je kunt later meer toevoegen. Reken op een uur: hoe meer je er nu in stopt, hoe meer je eruit haalt. We beginnen met acht klikvragen over jou, in vier korte blokken: wie je bent, hoe je beslist, wat goed werk is en wat je nooit wilt zien. Dat kost een paar minuten. Daarna de privacy, en dan kijken we of je mail en je agenda goed gekoppeld zijn."
 
 ## 1b. Je profiel: acht klikvragen
 
@@ -51,15 +65,16 @@ De gebruiker merkt meteen: dit gaat over mij. Stel de acht vragen van De voorkan
 
 ## 2. Privacy
 
-In één bericht:
+Begin met één klikvraag (zie Klikvragen in SKILL.md): "Staat **Help improve Claude** uit? Je vindt het bij **Settings**, dan **Privacy**. Staat het uit, dan worden je gesprekken niet gebruikt om Claude te trainen." Met opties: ja, staat uit · nee, ik zet het nu uit · weet ik niet. Bij "weet ik niet": geef de weg nog eens en vraag of het gelukt is. Zet het antwoord bij Training in de Instellingen: "uit" met de datum, of "aan of onbekend" met de datum. Het blijft een advies: wie het aan laat, gaat gewoon door. Zet nooit zinnen als "niet openbaar maken" in prompts of skills als oplossing: die veranderen de instelling niet.
 
-1. **Training:** "Liever niet dat Claude van je gesprekken leert? Klik dan op **Settings**, dan **Privacy**, en zet **Help improve Claude** uit." Dit is een advies, geen eis.
-2. **Niet openen:** welke omgevingen, links en bijlagen mag ik nooit openen? Bijvoorbeeld SharePoint, Teams of documenten van opdrachtgevers.
-3. **Alleen kop:** van welke afzenders of domeinen mag ik alleen onderwerp, afzender en datum lezen, niet de inhoud?
-4. **Zonder onderwerp:** werk je met patiënten, cliënten of leerlingen, en staan hun namen soms in een onderwerp? Noem dan die afzenders of domeinen, en hoe ik die mail noem, bijvoorbeeld "mail van de praktijk". Dan komt ook het onderwerp niet in je briefing of in het geheugen.
-5. **De scan:** "Straks lees ik, als je dat goed vindt, tot 30 mails die je de laatste 90 dagen zelf verstuurde, en kijk ik naar je agenda van de laatste vier weken. Zo leer ik hoe je schrijft en hoe je week loopt. Ik bewaar geen inhoud, alleen hoe je schrijft. Wat je hierboven noemt, sla ik over." Het akkoord vraag je in stap 3d.
+Daarna in één bericht:
 
-Geen antwoord op 2 of 3: laat het leeg en zet `[CHECK]` erachter. De eerste weekreview vraagt het nog één keer (zie `weekreview.md`). Geen antwoord op 4: laat het leeg, zonder `[CHECK]`.
+1. **Niet openen:** welke omgevingen, links en bijlagen mag ik nooit openen? Bijvoorbeeld SharePoint, Teams of documenten van opdrachtgevers.
+2. **Alleen kop:** van welke afzenders of domeinen mag ik alleen onderwerp, afzender en datum lezen, niet de inhoud?
+3. **Zonder onderwerp:** werk je met patiënten, cliënten of leerlingen, en staan hun namen soms in een onderwerp? Noem dan die afzenders of domeinen, en hoe ik die mail noem, bijvoorbeeld "mail van de praktijk". Dan komt ook het onderwerp niet in je briefing of in het geheugen.
+4. **De scan:** "Straks lees ik, als je dat goed vindt, tot 30 mails die je de laatste 90 dagen zelf verstuurde, en kijk ik naar je agenda van de laatste vier weken. Zo leer ik hoe je schrijft en hoe je week loopt. Ik bewaar geen inhoud, alleen hoe je schrijft. Wat je hierboven noemt, sla ik over." Het akkoord vraag je in stap 3d.
+
+Geen antwoord op 1 of 2: laat het leeg en zet `[CHECK]` erachter. De eerste weekreview vraagt het nog één keer (zie `weekreview.md`). Geen antwoord op 3: laat het leeg, zonder `[CHECK]`.
 
 ## 3. Koppelingen
 
@@ -67,7 +82,7 @@ Geen antwoord op 2 of 3: laat het leeg en zet `[CHECK]` erachter. De eerste week
 
 **Kijken.** Lees één ding uit elke koppeling die aan staat: de onderwerpregel van de laatste mail, de afspraken van vandaag, één map in Google Drive of Dropbox, één zoekopdracht in Notion. Zo weet je welke koppelingen werken. Kijk bij Microsoft 365 ook of je concepten kunt maken. Onthoud de uitkomst voor het veld Concepten. Lees ook het mailadres van de gebruiker uit de mailkoppeling.
 
-**Aanvullen.** Ontbreekt iets wat de gebruiker wel gebruikt, zeg dan waar het staat: "Klik op **Customize**, dan **Plugins**, kies **Chief of Staff...and stuff** en open het tabblad **Connectors**. Klik op **Connect** bij [naam]."
+**Aanvullen.** Ontbreekt iets wat de gebruiker wel gebruikt, laat het dan in de chat aanzetten, zoals in stap 0a: met een knop om te verbinden als je die kunt voorstellen, anders via **+** onder in de chat, dan **Connectors**. Lukt het zo niet: "Klik op **Customize**, dan **Plugins**, kies **Chief of Staff...and stuff** en open het tabblad **Connectors**. Klik op **Connect** bij [naam]."
 
 In de plug-in zitten deze koppelingen:
 
