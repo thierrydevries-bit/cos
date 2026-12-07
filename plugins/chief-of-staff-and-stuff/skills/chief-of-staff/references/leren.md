@@ -19,7 +19,7 @@ De gebruiker reageert op een briefing: in de chat, in een gesproken bericht of i
 Wie net begint, weet nog niet hoe je de chief of staff iets leert. Daarom vraag je erom, licht en kort.
 
 - **Wanneer:** in de eerste tien ochtendbriefings na de proefbriefing: de eerste tien entries met Soort Ochtend na de eerste entry met Soort Proef in het Briefinglog (zoals bij `restant.md`). Niet in de proefbriefing zelf. Daarna stopt het. In de lichte opzet is er geen Briefinglog: daar vraag je het niet.
-- **Hoe:** als laatste regel van de briefing, letterlijk: "Klopt dit? a) ja b) een punt hoort er niet in (zeg b1, b2 of b3) c) ik mis iets". Een letter, of b met het nummer, is genoeg. De regel telt niet mee voor de 220 woorden en niet voor het maximum aantal punten.
+- **Hoe:** als laatste regel van de briefing, letterlijk: "Klopt dit? a) ja b) een punt hoort er niet in (zeg b1, b2 of b3) c) ik mis iets". Een letter, of b met het nummer, is genoeg. Heeft de briefing geen punten, gebruik dan de korte vorm uit Een rustige ochtend in `briefing-format.md`. De regel telt niet mee voor de 220 woorden en niet voor het maximum aantal punten.
 - **Verwerken,** via Kanaal 1:
   - a: *Reactie* Gebruikt zonder aanpassing.
   - b met een nummer: *Reactie* Aangepast, en een regelvoorstel over waarom dat punt er niet in hoort. Weet je het waarom niet, vraag het dan in één korte vraag. b zonder nummer: vraag welk punt.
@@ -50,7 +50,7 @@ Een impliciet signaal wordt pas een regelvoorstel als het in drie verschillende 
 - Regelvoorstellen verzamel je uit *Geleerde regel* van de week. In de weekreview leg je er hooguit drie voor, met bewijs: welke dagen, wat er gebeurde.
 - Keurt de gebruiker een voorstel goed, zet het dan onder Geleerd in de Spelregels, met datum, en verhoog het versienummer (v0.1 wordt v0.2).
 - Wijst de gebruiker het af, noteer dat in de entry, zodat je het niet opnieuw voorstelt.
-- **Een patroon één keer.** Een patroon leg je één keer voor, in de weekreview. Kijk eerst in de entries met Soort Weekreview in het Briefinglog of het er al stond. Stond het er, dan niet opnieuw, ook niet als er geen antwoord kwam. In de ochtendbriefing noem je geen patronen.
+- **Een patroon één keer.** Een patroon leg je één keer voor, in de weekreview. Kijk daarvoor in de entries van de laatste vier weken, en in de entries met Soort Weekreview of het er al stond. Stond het er, dan niet opnieuw, ook niet als er geen antwoord kwam. Een afgewezen regelvoorstel komt niet terug. De acht weken in `weekreview.md` gelden voor routines en tips in het verbeterblok. In de ochtendbriefing noem je geen patronen. Het nee-voorstel valt hier niet onder: dat blijft gaan over een item dat twee briefings bleef liggen.
 - Regels onder Geleerd winnen van de skill. Spreken twee geleerde regels elkaar tegen, leg dat voor in de weekreview.
 
 ## De stand

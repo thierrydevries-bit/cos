@@ -9,8 +9,6 @@ Een briefing heeft twee soorten punten, samen hooguit vijf:
 
 Vijf is een maximum, geen doel. Zijn er geen kleine acties, dan blijft het bij de belangrijke. Een groot punt wordt nooit "even tussendoor" om ruimte te maken.
 
-**Een rustige ochtend.** Is er weinig dat vandaag moet, schrijf dan een korte briefing: de zin over de dag en daarna "Niets dat vandaag moet." Vul niet aan om op drie te komen. Een punt komt alleen onder Belangrijk vandaag als er vandaag of morgen een deadline is, een afspraak die voorbereiding vraagt of iemand die op de gebruiker wacht. Schrijf nooit "vandaag" of "dringend" bij iets dat ook volgende week kan.
-
 1. **Iemand wacht op de gebruiker en het loopt vandaag of morgen af.** Een toezegging met een deadline, een klant die een antwoord verwacht, een betaling die vandaag moet.
 2. **Een afspraak vandaag die voorbereiding nodig heeft.** Een gesprek met externe deelnemers, geen vast intern overleg.
 3. **Een klant of kans die stil dreigt te vallen.** Geen contact meer sinds meer dan 7 dagen, terwijl er iets openstaat.
@@ -20,6 +18,11 @@ Vijf is een maximum, geen doel. Zijn er geen kleine acties, dan blijft het bij d
 
 Bij gelijke rang: klant boven sales boven intern. Twijfel je dan nog, kijk dan naar de volgorde bij "Waar ik je voor nodig heb" op Over mij. Privé alleen als het botst met werk of een deadline heeft (een besteldeadline voor een feestdag telt als deadline).
 
+**Een rustige ochtend.** Op een rustige ochtend staat er weinig op de lijst hierboven dat echt open staat. Schrijf dan een korte briefing en vul niet aan om op drie te komen. Een punt van rang 3 tot en met 6 komt er alleen in als het echt open staat, niet om de ruimte te vullen. Schrijf nooit "vandaag" of "dringend" bij iets dat ook volgende week kan.
+- Geen belangrijke punten, wel iets tussendoor: na de zin over de dag "Niets groots vandaag.", dan Even tussendoor.
+- Helemaal geen punten: na de zin over de dag "Niets dat vandaag moet."
+- De regels onder de lijn blijven gewoon staan, net als "Nieuw sinds". De vraag "Klopt dit?" wordt bij nul punten: "Klopt dit? a) ja c) ik mis iets".
+
 **Niet in de briefing:** wat de gebruiker al zelf in de agenda heeft gezet, nieuwsbrieven, meldingen zonder actie, en items met *Bevestigd* uit die ouder zijn dan 3 dagen (behalve een Verzoek aan mij waarvan de thread nog onbeantwoord is, en een item met Status Wacht op ander uit verzonden mail waarop nog geen antwoord kwam, buiten Alleen kop en Zonder onderwerp).
 
 **Elk punt is een actie van de gebruiker.** Wat jij zelf gaat doen (iets uitzoeken, een voorbereiding maken) is geen punt. Dat bied je onder de lijn aan (zie Een aanbod). Schrijf de kop als handeling ("Stuur Sanne je antwoord"), niet als onderwerp. Zit er een besluit in (prijs, ja of nee), zet het besluit in de kop.
@@ -28,7 +31,7 @@ Bij gelijke rang: klant boven sales boven intern. Twijfel je dan nog, kijk dan n
 
 **Weglaten is een keuze.** Staat er meer open, noem dan het aantal in één regel ("Nog 4 open, geen haast, staan in het register"). Geen lijst.
 
-**Een aanbod.** Bied je iets aan, stel dan één concrete vraag: wat je doet, en hoe lang het de gebruiker kost. Bijvoorbeeld: "Zal ik de offerte klaarzetten? Kost jou 5 minuten om na te lopen." Nooit "Kan ik ergens mee helpen?". Hooguit één aanbod per briefing, onder de lijn.
+**Een aanbod.** Wat je in deze run al klaarzette, noem je bij het punt ("Concept staat in je mail"). Een aanbod is alleen voor wat je niet deed: meer dan de drie concepten, of iets dat eerst input of een akkoord vraagt. Bied je iets aan, stel dan één concrete vraag: wat je doet, en hoe lang het de gebruiker kost. Bijvoorbeeld: "Zal ik de offerte klaarzetten? Kost jou 5 minuten om na te lopen." Nooit "Kan ik ergens mee helpen?". Hooguit één aanbod per briefing, onder de lijn.
 
 ## Schermtekst
 

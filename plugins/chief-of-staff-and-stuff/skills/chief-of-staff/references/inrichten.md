@@ -1,6 +1,6 @@
 # Inrichten
 
-Eenmalig, of als de Spelregels ontbreken. Alleen in een gesprek met de gebruiker, nooit in een geplande run. Doel: een werkende chief of staff die de gebruiker kent. Reken op een uur. Eerst kijk je of mail, agenda en geheugen gekoppeld zijn, en laat je wat ontbreekt meteen in de chat aanzetten. Dan acht klikvragen over de gebruiker zelf, dan privacy, de rest van de koppelingen en de scan, en daarna meteen een proefbriefing: de gebruiker kan direct beginnen. Na de proefbriefing volgt de rest van de start van de kennismaking, tot het stoppunt (`kennismaking.md`). Al het andere komt later, via de weekreview. Maak niets aan voordat de gebruiker de vragen heeft beantwoord.
+Eenmalig, of als de Spelregels ontbreken. Alleen in een gesprek met de gebruiker, nooit in een geplande run. Doel: een werkende chief of staff die de gebruiker kent. Reken op een uur. Eerst kijk je of mail en agenda gekoppeld zijn, en laat je wat ontbreekt meteen in de chat aanzetten. Dan acht klikvragen over de gebruiker zelf, dan privacy, de rest van de koppelingen en de scan, en daarna meteen een proefbriefing: de gebruiker kan direct beginnen. Na de proefbriefing volgt de rest van de start van de kennismaking, tot het stoppunt (`kennismaking.md`). Al het andere komt later, via de weekreview. Maak niets aan voordat de gebruiker de vragen heeft beantwoord.
 
 Knoppen in Claude zijn Engels. Noem ze letterlijk en vet, met de weg erheen: klik op **Customize**, dan **Connectors**. Bedoel je het blok Instellingen in de Spelregels, zeg dan "het blok Instellingen in je Spelregels", zodat het niet verward wordt met **Settings** van Claude.
 
@@ -10,17 +10,18 @@ Is er een startpakket (stap 0b), dan vraag je in stap 1b, 2, 3b, 3c, 4 en 8b all
 
 ## 0a. Eerst koppelen
 
-Kijk, zonder iets te vragen, welke koppelingen al werken. Lees één ding uit elke koppeling die aan staat: de onderwerpregel van de laatste mail, de afspraken van vandaag, één zoekopdracht in Notion of Google Drive. Nodig zijn mail, agenda en een plek voor het geheugen. Notion werkt het best.
+Kijk, zonder iets te vragen, of mail en agenda gekoppeld zijn. Doe één kleine leesactie per koppeling en kijk alleen of er antwoord komt. Toon en bewaar niets van wat je leest: de privacyregels volgen pas in stap 2.
 
-- **Alles werkt:** zeg er niets over en ga door met stap 0.
-- **Er ontbreekt iets:** dan is dit je eerste bericht, nog voor de uitleg van stap 1. Zeg in hooguit twee zinnen wat ontbreekt en waarom: zonder mail en agenda is er geen briefing, zonder geheugen geen lijst met toezeggingen. Laat het daarna in deze chat aanzetten:
-  - Kun je in de chat een koppeling voorstellen met een knop om te verbinden, doe dat dan voor elke koppeling die ontbreekt: Gmail en Google Calendar of Microsoft 365, en Notion.
+- **Mail en agenda werken:** zeg er niets over en ga door met stap 0.
+- **Mail of agenda ontbreekt:** dan is dit je eerste bericht, nog voor de uitleg van stap 1. Zeg in hooguit twee zinnen wat ontbreekt en waarom: zonder mail en agenda is er geen briefing. Laat het daarna in deze chat aanzetten:
+  - Kun je in de chat een koppeling voorstellen met een knop om te verbinden, doe dat dan voor wat ontbreekt: Gmail en Google Calendar, of Microsoft 365.
   - Kan dat niet, geef dan de weg in de chat zelf: "Klik op **+** onder in de chat, dan **Connectors**, en zet [naam] aan. Staat hij er nog niet bij, kies dan de connector uit de lijst en klik op **Connect**."
+  - Zeg in één zin dat een geheugen ook kan, nu of in stap 5: "Gebruik je Notion of Google Drive? Die kun je nu meteen koppelen. Zonder kan ook." Stel bij Notion of Google Drive dezelfde knop voor. Bij Google Drive ook Google Docs en Google Sheets.
   - Sluit af met: "Zeg 'klaar' als het staat. Dan kijk ik of het werkt."
-- **Na "klaar":** kijk opnieuw. Werkt het, zeg dat in één regel en ga door met stap 0. Werkt het nog niet, zeg wat je ziet en geef de weg nog één keer.
+- **Na "klaar":** kijk opnieuw, op dezelfde manier. Werkt het, zeg dat in één regel, zonder iets te tonen van wat je las, en ga door met stap 0. Werkt het nog niet, zeg wat er niet lukt en geef de weg nog één keer.
 - **Wil de gebruiker eerst verder zonder,** dan mag dat. Zeg in één zin wat dan nog niet werkt. In stap 3 kom je erop terug. Zonder mail én agenda stopt het inrichten in stap 3.
 
-Werk met wat de gebruiker al heeft: Google of Microsoft, Notion of Google Drive. Laat niemand van tool wisselen.
+Werk met wat de gebruiker al heeft: Google of Microsoft, Notion, Google Drive of licht. Laat niemand van tool wisselen.
 
 ## 0. Bestaat er al iets?
 
@@ -65,7 +66,7 @@ De gebruiker merkt meteen: dit gaat over mij. Stel de acht vragen van De voorkan
 
 ## 2. Privacy
 
-Begin met één klikvraag (zie Klikvragen in SKILL.md): "Staat **Help improve Claude** uit? Je vindt het bij **Settings**, dan **Privacy**. Staat het uit, dan worden je gesprekken niet gebruikt om Claude te trainen." Met opties: ja, staat uit · nee, ik zet het nu uit · weet ik niet. Bij "weet ik niet": geef de weg nog eens en vraag of het gelukt is. Zet het antwoord bij Training in de Instellingen: "uit" met de datum, of "aan of onbekend" met de datum. Het blijft een advies: wie het aan laat, gaat gewoon door. Zet nooit zinnen als "niet openbaar maken" in prompts of skills als oplossing: die veranderen de instelling niet.
+Begin met één klikvraag (zie Klikvragen in SKILL.md): "Staat **Help improve Claude** uit? Je vindt het bij **Settings**, dan **Privacy**. Staat het uit, dan worden je gesprekken niet gebruikt om Claude te trainen." Met opties: ja, staat uit · ik zet het nu uit · nee, ik laat het aan · weet ik niet. Bij "ik zet het nu uit" en "weet ik niet": geef de weg en vraag of het gelukt is. Zie je de knop niet, zet dan "n.v.t.". Zet het antwoord bij Training in de Instellingen: "uit", "aan" of "n.v.t.", met de datum. Alleen bij een bevestigd "uit" schrijf je "uit". Het blijft een advies: wie het aan laat, gaat gewoon door. Zet nooit zinnen als "niet openbaar maken" in prompts of skills als oplossing: die veranderen de instelling niet.
 
 Daarna in één bericht:
 

@@ -1,10 +1,10 @@
 # Changelog
 
 ## 1.16.0 · 7 december 2026
-- **Eerst je koppelingen.** `/inrichten` kijkt meteen of je mail, je agenda en je geheugen gekoppeld zijn. Ontbreekt er iets, dan zet je het eerst aan, in de chat zelf: met een knop om te verbinden als Claude die kan tonen, anders via **+** onder in de chat. Daarna kijkt hij of het werkt. Werkt alles al, dan merk je er niets van en begin je met je profiel.
-- **Privacy als vraag.** Bij het inrichten vraagt hij of **Help improve Claude** uit staat (Settings, Privacy). Het antwoord staat in je Instellingen bij Training. Staat het niet uit, dan vraagt de eerste weekreview het nog één keer. Het blijft een advies.
-- **Rustig is rustig.** Is er weinig te melden, dan krijg je een korte briefing: "Niets dat vandaag moet." Geen opvulling, en niets klinkt dringender dan het is.
-- **Een aanbod is concreet.** Kan hij iets voor je klaarzetten, dan vraagt hij het met wat het jou kost: "Zal ik de offerte klaarzetten? Kost jou 5 minuten." Hooguit één aanbod per briefing.
+- **Eerst je koppelingen.** `/inrichten` kijkt meteen of je mail en je agenda gekoppeld zijn. Ontbreekt er iets, dan zet je het eerst aan, in de chat zelf, en Notion of Google Drive mag er meteen bij: met een knop om te verbinden als Claude die kan tonen, anders via **+** onder in de chat. Daarna kijkt hij of het werkt. Werkt alles al, dan merk je er niets van en begin je met je profiel.
+- **Privacy als vraag.** Bij het inrichten vraagt hij of **Help improve Claude** uit staat (Settings, Privacy). Het antwoord staat in je Instellingen bij Training. Staat het niet uit, dan vraagt een weekreview het nog één keer, daarna niet meer. Het blijft een advies.
+- **Rustig is rustig.** Is er weinig te melden, dan krijg je een korte briefing, bijvoorbeeld "Niets dat vandaag moet." Geen opvulling, en niets klinkt dringender dan het is.
+- **Een aanbod is concreet.** Wat hij al klaarzette, staat gewoon bij het punt. Kan hij nog iets klaarzetten dat jouw input vraagt, dan vraagt hij het met wat het jou kost: "Zal ik de offerte klaarzetten? Kost jou 5 minuten." Hooguit één aanbod per briefing.
 - **Wie wacht op mij:** hooguit zes, de oudste eerst. Zijn er meer, dan hoor je het aantal.
 - **Patronen pas na drie weken.** Een patroon in hoe je reageert, legt hij pas voor als het in drie verschillende weken terugkomt, en dan één keer, in de weekreview. Niet in de ochtendbriefing.
 - **Gebruik je de plug-in al?** Alles werkt zoals het werkte. In je volgende weekreview kan de vraag over Help improve Claude één keer langskomen.
