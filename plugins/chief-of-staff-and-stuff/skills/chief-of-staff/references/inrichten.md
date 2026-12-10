@@ -151,6 +151,7 @@ Stel daarna deze vragen in één bericht en wacht op antwoord:
 3. Hoe laat wil je de briefing, en op welke dagen werk je?
 4. Je focus: wat zijn je twee of drie belangrijkste doelen voor dit kwartaal?
 5. Waar wil je vooral meer ruimte voor? Kies er een of twee: rust in je hoofd, tijd voor je gezin, ruimte om na te denken, verbinding, energie, focus. Of zeg het in je eigen woorden. Overslaan mag. Kun je klikbare vragen stellen, stel deze dan los en klikbaar, na de andere vijf.
+   Stel daarna, los en open, nog één vraag: "En is er iets wat je al jaren wilt doen, maar waar het nooit van komt? Een fotoboek, een instrument, schrijven, een reis. Eén zin is genoeg." Overslaan mag. Sla deze vraag niet zelf over omdat het inrichten lang duurt: het is de vraag waar de tijd die vrijkomt naartoe gaat.
 6. Zal ik voor je letten op voorverkoop en early birds? Noem een paar festivals, zalen of artiesten. Krijg je er mail van, dan kijk ik elke week in je mail. Anders kijk ik eens per maand op het web. Elk kwartaal vraag ik of je er iets bij wilt. Of zeg "nu even niet".
 
 Mail en agenda volgen uit stap 3. Al het andere krijgt een standaard met `[CHECK]`:
@@ -163,7 +164,7 @@ Mail en agenda volgen uit stap 3. Al het andere krijgt een standaard met `[CHECK
 - Inboxronde aan (zie stap 7). Verder geen modules, geen seintjes, geen avondafsluiting. Na akkoord alleen agendablokken zonder gasten zetten of verschuiven en de eigen geplande taken aanmaken, aanpassen en één keer laten lopen; met de routine Opruimen ook bestanden verplaatsen; met de Inboxronde labels zetten, de Houden-lijst bijwerken en op verzoek afmelden in de browser.
 - Agenda: alles met anderen is hard, eigen blokken als werkblok, focus en sport zijn flexibel, 15 minuten ruimte tussen afspraken (zie `agenda.md`).
 
-Geen antwoord op vraag 2: kies Notion als die koppeling werkt, anders licht. Geen focus: laat de Focus leeg; dan doe je alleen nee-voorstellen op "bleef liggen". Vraag 5 zet je in het blok Focus bij Ruimte voor. Geen antwoord: laat het leeg. Vraag 6 zet je bij Spotten, per favoriet met de soort: afzender, vast evenement met de periode, of artiest. Bij een afzender zet je het adres of domein erbij, als je het in de mail ziet. Bij een artiest geldt alleen de artiest zelf live, geen tribute of cover. "Nu even niet" zet je met de datum. Geen antwoord: laat het leeg. Noemt iemand gezondheid of hoe het gaat, bewaar dan alleen de keuze uit de lijst, of niets. Dit is geen test: vraag niet door. Zegt iemand dat het niet goed gaat, volg dan de regel Niet nu in SKILL.md. Het inrichten kan wachten. Voor de naam is er geen standaard: vraag hem opnieuw.
+Geen antwoord op vraag 2: kies Notion als die koppeling werkt, anders licht. Geen focus: laat de Focus leeg; dan doe je alleen nee-voorstellen op "bleef liggen". Vraag 5 zet je in het blok Focus bij Ruimte voor. Geen antwoord: laat het leeg. Het antwoord op de open vraag erna zet je bij Al jaren, in de woorden van de gebruiker, zonder reden. Gaat het over gezondheid of hoe iemand zich voelt, zet dan alleen "eigen wens". Geen antwoord: laat het leeg. Vraag niet door en vraag niet waarom het er nooit van kwam. Klein maken doe je in de afronding (stap 8c). Vraag 6 zet je bij Spotten, per favoriet met de soort: afzender, vast evenement met de periode, of artiest. Bij een afzender zet je het adres of domein erbij, als je het in de mail ziet. Bij een artiest geldt alleen de artiest zelf live, geen tribute of cover. "Nu even niet" zet je met de datum. Geen antwoord: laat het leeg. Noemt iemand gezondheid of hoe het gaat, bewaar dan alleen de keuze uit de lijst, of niets. Dit is geen test: vraag niet door. Zegt iemand dat het niet goed gaat, volg dan de regel Niet nu in SKILL.md. Het inrichten kan wachten. Voor de naam is er geen standaard: vraag hem opnieuw.
 
 ## 5. Geheugen aanmaken
 
@@ -199,7 +200,7 @@ Leg uit waar: "Klik op **Customize**, dan **Connectors**, kies een koppeling en 
 
 Drie taken, met de tijden en de werkdagen uit het blok Instellingen en de echte link naar de Spelregels. In de lichte opzet zet je op de plaats van de link het hele blok Spelregels als tekst.
 
-**Zelf plannen, na een ja.** Heb je een tool om taken te plannen, laat dan de drie taken zien en vraag: "Zal ik ze voor je inplannen?" Na een ja maak je ze aan. Twijfel je over een dag of een tijd, vraag het dan nu: straks is de gebruiker er niet bij. Kies een tijd een paar minuten eerder dan het hele of halve uur, bijvoorbeeld 07:23 in plaats van 07:30, want dan is het rustiger. In de Instellingen blijft de tijd staan die de gebruiker noemde. Zeg daarna wat er staat en waar de gebruiker de taken terugvindt. Een taak die iets verstuurt, plan je nooit. Een proefrun bied je aan in de afronding (stap 8c).
+**Zelf plannen, na een ja.** Heb je een tool om taken te plannen, laat dan de drie taken zien en vraag: "Zal ik ze voor je inplannen?" Na een ja maak je ze aan. Twijfel je over een dag of een tijd, vraag het dan nu: straks is de gebruiker er niet bij. Kies een tijd een paar minuten eerder dan het hele of halve uur, bijvoorbeeld 07:23 in plaats van 07:30, want dan is het rustiger. De weekreview plan je een kwartier voor het blok uit Het blok voor de weekreview hieronder, bijvoorbeeld 14:43 voor een blok om 15:00. Dan staat hij klaar als de gebruiker gaat zitten. Geef de taken geen map mee: een taak met een map loopt alleen als de computer aan staat en de Claude-app open is. In de Instellingen blijft de tijd staan die de gebruiker noemde. Zeg daarna wat er staat en waar de gebruiker de taken terugvindt. Een taak die iets verstuurt, plan je nooit. Een proefrun bied je aan in de afronding (stap 8c).
 
 **Kun je niet plannen,** geef de taken dan aan de gebruiker om zelf te plannen.
 
@@ -210,7 +211,7 @@ Opdracht: Gebruik de skill chief-of-staff en maak de ochtendbriefing.
           Spelregels: [link]
 
 Naam:     Weekreview
-Wanneer:  [laatste werkdag] om 15:00
+Wanneer:  [laatste werkdag], een kwartier voor het blok (standaard 14:45)
 Opdracht: Gebruik de skill chief-of-staff en maak de weekreview.
           Spelregels: [link]
 
@@ -225,6 +226,8 @@ Wil de gebruiker de Inboxronde niet, laat de derde taak dan weg en zet de Inboxr
 Kan de planner niet maandelijks, kies dan elke maandag om 08:40 en zet in de opdracht: "Staat er deze kalendermaand al een entry met Soort Inboxronde, stop dan zonder iets te doen." In de lichte opzet kan dat niet: laat de taak weg en zeg dat de gebruiker elke maand zelf `/inboxronde` doet.
 
 Plant de gebruiker zelf, zeg er dan bij hoe het moet: "Plak de opdracht in een nieuw gesprek, vraag Claude hem te plannen en klik op **Schedule**. Werk je in Cowork: klik op **Scheduled**, dan **New task**." In beide gevallen: elke geplande run telt mee voor het gebruik van je Claude-abonnement.
+
+**Het blok voor de weekreview.** De taak maakt de weekreview klaar. Lezen en beslissen doet de gebruiker, en dat gebeurt alleen als er tijd voor in de agenda staat. Een taak zonder blok is maar de helft. Zeg dat in één zin en stel het blok direct na de taken voor: elke week terugkerend, op de dag en de tijd van de weekreview uit de Instellingen, 30 minuten, zonder gasten, titel `Weekreview lezen`, in de beschrijving "Open je weekreview in Claude en beslis wat erin staat." Na een ja zet je het als terugkerende afspraak in de schrijfagenda en vraag je: "Zie je het op je telefoon?" Geen testafspraak, want je verwijdert niets. Ziet de gebruiker het niet, dan staat die agenda op de telefoon uit. Kun je niet in de agenda schrijven, of staat de agenda op alleen lezen, geef dan dag, tijd, duur en titel om zelf als terugkerende afspraak te zetten, en vraag: "Staat hij erin?" Zet het antwoord bij Weekreviewblok in de Instellingen: `gezet`, `zelf gezet` of `nee JJJJ-MM-DD`. Een nee is goed: de briefing na de eerste weekreview vraagt het nog één keer (zie `restant.md`).
 
 Geef in één zin dit advies: "Zet op je telefoon de meldingen van Claude aan, want dat gaat niet vanzelf, en die van andere apps uit. Dan zie je alleen wat ik voor je klaarzet." Dit is een advies, geen eis.
 
@@ -242,12 +245,13 @@ Volg De startserie in `kennismaking.md`, tot het stoppunt. Vraag alleen wat nog 
 
 ## 8c. Afronding
 
-Een korte afronding. Wat een antwoord vraagt, stel je een voor een: eerst de agenda, dan het blok voor de weekreview, dan de proefrun. De rest past in hooguit acht regels.
+Een korte afronding. Wat een antwoord vraagt, stel je een voor een: eerst de agenda, dan Al jaren, dan de proefrun. De rest past in hooguit acht regels.
 
 - wat er klaarstaat, met de link naar "Chief of staff" (in de lichte opzet: het blok Spelregels om te plakken);
 - welke `[CHECK]`-punten de gebruiker nog kan nalopen in het blok Instellingen in je Spelregels;
 - één regel over de agenda: "Zo lees ik je agenda: hard is [voorbeelden van vandaag], flexibel is [voorbeelden van vandaag], 15 minuten ruimte. Klopt dat?" Vul het blok Agenda aan op het woord van de gebruiker. Staat er nog geen `vast: ... vrij` achter Hard, vraag daarna één keer: "Zijn er vaste tijden die vrij blijven, ook als ze niet in je agenda staan? Bijvoorbeeld doordeweeks 19:00 tot 21:00." Zet een antwoord achter Hard als `vast: [dagen en tijden] vrij`, zonder reden. Geen antwoord of nee: zet niets (zie `agenda.md`, Leeg is niet vrij);
-- stel een eigen blok voor de weekreview voor, op de dag en de tijd uit de Instellingen. Na een ja zet je het in de schrijfagenda en vraag je: "Zie je het op je telefoon?" Geen testafspraak, want je verwijdert niets. Ziet de gebruiker het niet, dan staat die agenda op de telefoon uit;
+- **Al jaren klein maken,** alleen als er iets bij Al jaren staat. Vraag: "Je wilt al jaren [Al jaren]. Wat is het kleinste wat je vanaf vandaag kunt doen, zonder dat het extra tijd kost?" Blijft het stil, geef dan één voorbeeld dat erbij past: bij een fotoboek elke goede foto meteen een hartje geven, bij schrijven elke avond één zin in je notities. Vraag daarna: "Waar koppel je het aan? Iets wat je al elke dag of week doet, zoals de koffie, de trein of het wandelen met de hond." Zet het antwoord achter Al jaren: `klein: [gewoonte], bij [moment]`. Geen antwoord: laat het zo. Je coacht niet. Zeg erbij: "Komt er ruimte vrij in je agenda, dan stel ik in de weekreview voor om die hieraan te geven.";
+- staat er nog niets bij Weekreviewblok, omdat stap 7 werd overgeslagen, vraag het blok voor de weekreview dan hier één keer (zie stap 7);
 - alleen met Notion of Google Drive: "Zet de Claude-app op je telefoon. Onderweg tik je op de microfoon van je toetsenbord en zeg je: noteer, gevolgd door wat je kwijt wilt.";
 - "Later, als je wilt: je hoofd leegmaken, je doelen uitwerken (/doelen), je schrijfstijl als de scan is overgeslagen (/mijn-stem), modules zoals Feestdagen of Fit & mindful, en seintjes overdag. Ik bied ze een voor een aan in de weekreview.";
 - "Reageer de komende twee weken op elke briefing, ook als hij goed is. Daar leer ik van.";

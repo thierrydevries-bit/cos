@@ -46,9 +46,10 @@ claude plugin install chief-of-staff-and-stuff@thierrydevries
 
 1. Voeg de plug-in toe en klik op het tabblad **Connectors** van de plug-in op **Connect** bij je mail, agenda en Notion (of Google Drive). Ze verschijnen daarna ook onder **Customize**, dan **Connectors**. Vergeten? Dan helpt `/inrichten` je er als eerste mee, in de chat.
 2. Typ `/` in een nieuwe chat en kies **inrichten**, of zeg "richt mijn chief of staff in". Open de [startpagina](https://getpresent.nl/starten/) ernaast: daar staat de checklist voor de stappen buiten de chat. Reken op een uur.
-3. De drie geplande taken (de ochtendbriefing, de weekreview en de Inboxronde) plant hij na je ja zelf in. Kan dat niet in jouw Claude, dan geeft hij ze je om zelf te plannen.
-4. Reageer de eerste twee weken op elke briefing. Daar leert hij van.
-5. In je eerste drie weekreviews vraagt hij of je verder wilt met de kennismaking. Zeg in een nieuw gesprek "ken je mij" om te zien wat hij van je weet.
+3. De drie geplande taken (de ochtendbriefing, de weekreview en de Inboxronde) plant hij na je ja zelf in. Kan dat niet in jouw Claude, dan geeft hij ze je om zelf te plannen. Bij de weekreview hoort een terugkerend blok van een half uur in je agenda: de taak maakt hem klaar, in het blok lees en beslis je.
+4. Hij vraagt wat je al jaren wilt doen, maar waar het nooit van komt. Dat maak je samen klein, en de weekreview houdt het je elke week voor.
+5. Reageer de eerste twee weken op elke briefing. Daar leert hij van.
+6. In je eerste drie weekreviews vraagt hij of je verder wilt met de kennismaking. Zeg in een nieuw gesprek "ken je mij" om te zien wat hij van je weet.
 
 Losse dingen tussendoor: "noteer: bel de gemeente", "bespreek met Sanne: de planning", "wat kan ik nu doen?", "plan dit project", "hoofd leegmaken", "andere toon", "bereid deze klus voor: de plint ophangen", "zet weg: kerstverlichting, zolder", "zet de ticketradar aan".
 

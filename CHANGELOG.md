@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.17.0 · 10 december 2026
+- **Al jaren.** Bij het inrichten vraagt hij: "Is er iets wat je al jaren wilt doen, maar waar het nooit van komt?" Een fotoboek, een instrument, schrijven. In de afronding maak je het samen klein: wat kun je vanaf vandaag doen, en waar koppel je het aan? Bijvoorbeeld elke goede foto meteen een hartje geven. Overslaan mag.
+- **Een vaste lens in de weekreview.** Elke weekreview houdt je voor wat je al jaren wilt, en wat er deze week mee gebeurde. Zonder oordeel. Is er volgende week een vrij half uur, dan stelt hij voor dat hieraan te geven. Staat er nog niets, dan vraagt hij het eens per maand. "Nu even niet" mag, dan laat hij het vier weken rusten.
+- **Challenges.** Staat er iets bij Al jaren, dan gaat een van de drie voorstellen daarover, zo klein dat het in een week past.
+- **Weekreview vast in je week.** De geplande taak maakt je weekreview klaar, een kwartier voor een terugkerend blok van een half uur in je agenda. In dat blok lees en beslis je. Kan hij niet in je agenda schrijven, dan krijg je dag, tijd en titel om zelf te zetten.
+- **Heb je hem gelezen?** De briefing na je eerste weekreview vraagt dat één keer. Staat er nog geen blok, dan biedt hij het aan.
+- **Geen map bij geplande taken.** Een taak met een map loopt alleen als je computer aan staat. Zonder map loopt hij ook als je computer slaapt.
+- **Gebruik je de plug-in al?** Alles werkt zoals het werkte. Zeg "pak het weekreviewblok op" of "pak al jaren op", dan doe je die stap alsnog. In de eerste vier weken na het inrichten biedt de briefing ze ook vanzelf aan.
+
 ## 1.16.0 · 7 december 2026
 - **Eerst je koppelingen.** `/inrichten` kijkt meteen of je mail en je agenda gekoppeld zijn. Ontbreekt er iets, dan zet je het eerst aan, in de chat zelf, en Notion of Google Drive mag er meteen bij: met een knop om te verbinden als Claude die kan tonen, anders via **+** onder in de chat. Daarna kijkt hij of het werkt. Werkt alles al, dan merk je er niets van en begin je met je profiel.
 - **Privacy als vraag.** Bij het inrichten vraagt hij of **Help improve Claude** uit staat (Settings, Privacy). Het antwoord staat in je Instellingen bij Training. Staat het niet uit, dan vraagt een weekreview het nog één keer, daarna niet meer. Het blijft een advies.

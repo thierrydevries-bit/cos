@@ -18,6 +18,8 @@ Eén onderdeel uit het inrichten dat nog open is of geparkeerd, met de statussen
 - een vraag uit stap 4 van `inrichten.md` die is overgeslagen;
 - de keuze bij Toon, als die leeg is (zie Toon in `kennismaking.md`);
 - Spotten op "nu even niet";
+- het blok voor de weekreview, als bij Weekreviewblok niets staat (stap 7 van `inrichten.md`);
+- Al jaren, als die regel nog ontbreekt in het blok Focus (stap 4 en 8c van `inrichten.md`);
 
 Niet: routines, modules en tips. Die biedt het verbeterblok van de weekreview aan. Ook niet: de kennismaking. Die heeft een eigen regel in de eerste drie weekreviews (`kennismaking.md`). Biedt het verbeterblok iets ook aan, zoals de agenda-kaart of de doelenronde bij een lege Focus, dan niet hier.
 
@@ -38,6 +40,14 @@ Zet in Punten van de Briefinglog-entry: `Restant: [onderdeel]`.
 - **"Stop":** zet "uit" bij Restant in de Instellingen.
 
 In een geplande run doe je alleen het aanbod. Je vult niets in.
+
+## Weekreview gelezen
+
+Eén keer, los van de regels hierboven, ook in de week dat er al een Restant-regel stond. In de eerste ochtendbriefing na de eerste entry met Soort Weekreview, onder de lijn:
+
+"Heb je je weekreview gelezen? Zeg ja of nog niet."
+
+Staat bij Weekreviewblok `nee` of niets, zet er dan achter: "Met een vast blok gebeurt het vanzelf. Zal ik elke [dag] om [tijd] een half uur zetten? Geef me een go." Na een go zet je het blok zoals in stap 7 van `inrichten.md`. Zet in Punten van de Briefinglog-entry: `Weekreview gelezen: gevraagd`. Daarna vraag je het niet meer. Bij "nog niet": geen druk, alleen het aanbod voor het blok. In de lichte opzet niet.
 
 ## Grenzen
 

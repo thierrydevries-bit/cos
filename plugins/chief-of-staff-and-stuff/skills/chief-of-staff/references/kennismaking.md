@@ -60,7 +60,7 @@ Na de startserie zijn blok 1 en blok 4 klaar. Blok 2 en blok 3 hebben een begin 
 
 - De controlevraag, als de scan botst met vraag 6. Bijvoorbeeld: "Je koos kort en zakelijk. In je mails aan klanten zie ik vaak een persoonlijke opening. Hoe zit dat?" Botst er niets, sla dit dan over.
 - Hoe de chief of staff tegen je schrijft: de keuze bij Toon (zie Toon hieronder).
-- Waar je meer ruimte voor wilt. Alleen als het in stap 4 is overgeslagen.
+- Waar je meer ruimte voor wilt, en wat je al jaren wilt doen (Al jaren). Alleen als het in stap 4 is overgeslagen.
 - Wat hij privé in de gaten mag houden, en wat niet.
 - Vaste ritmes die je agenda bepalen (zie Vaste ritmes hieronder).
 - Open, om in te spreken: "Over drie weken is het gelukt als ..." Dit is de enige open vraag van het profiel.

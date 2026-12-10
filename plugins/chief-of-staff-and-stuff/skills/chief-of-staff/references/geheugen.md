@@ -98,6 +98,7 @@ Spotten:         [leeg, "nu even niet (JJJJ-MM-DD)" met de favorieten erachter, 
 Klussen:         [leeg, of de plaats voor een bouwmarkt, en een bouwmarkt als de gebruiker die noemt. Alleen na een ja. Zie klussen.md]
 Huis:            [alleen met module Huis en klussen: link naar Huis en onderhoud; buitenkraan ja of nee; inrichten klaar, of "inrichten bezig" met wat al gedaan is; met Relax eventueel andere maanden voor de grote schoonmaak dan april en oktober. Zie huis.md]
 Restant:         [leeg, of uit. Zie restant.md]
+Weekreviewblok:  [leeg, gezet, zelf gezet, of nee JJJJ-MM-DD. Het terugkerende blok om de weekreview te lezen. Zie stap 7 van inrichten.md]
 Stand:           [leeg, of de link; met "maandelijks" erachter als de gebruiker dat wil]
 Tempo:           [leeg, of aan; alleen met Relax]
 Taken:           [waar de gebruiker nu zijn taken bijhoudt, uit het inrichten; bij een to-do-app de naam, met koppeling ja, nee of onbekend en de datum. Je schrijft nog niet in die app]
@@ -128,6 +129,7 @@ Ideetjes:        [link, alleen met module Feestdagen]
 3. [Doel dit kwartaal]
 Liever nee tegen: [...]
 Ruimte voor: [uit het inrichten, leeg mag]
+Al jaren:    [wat de gebruiker al jaren wil, in eigen woorden; met "klein: [gewoonte], bij [moment]" als dat er is, en "nu even niet (JJJJ-MM-DD)" als de gebruiker dat zegt; leeg mag. De weekreview kijkt er elke week naar. Zie stap 4 en 8c van inrichten.md]
 
 ## Woordenlijst
 [Namen, merken, leveranciers en adressen die je goed moet schrijven, één per regel. Leeg bij de start, of uit het startpakket.]

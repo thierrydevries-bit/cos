@@ -63,6 +63,7 @@ Eén scherm, hooguit ongeveer 220 woorden.
 [Eén regel Vorst, alleen met Relax en de module Huis en klussen, en alleen als er vorst verwacht wordt. Zie Uitbreiding Relax in SKILL.md.]
 [Eén regel "Challenge: [wat]", alleen op de eerste en de laatste dag van een challenge. Zie `challenges.md`.]
 [Eén regel "Restant", alleen in de eerste vier weken na het inrichten en hooguit één keer per week. Zie `restant.md`.]
+[Eén keer, in de eerste briefing na de eerste weekreview: "Heb je je weekreview gelezen?" Zie Weekreview gelezen in `restant.md`.]
 [Eén regel met Relax, alleen tijdens de onboarding: "De stap van vandaag", volgens de skill chief-of-staff-pro:onboarding. Zie Uitbreiding Relax in SKILL.md.]
 [Eén regel als er nieuwe dingen verhelderd zijn: "Genoteerd en verhelderd: N. M voorstellen hieronder. Nog K in te delen." Hooguit drie voorstellen (naar de parkeerplaats, laten vallen, nieuw project), onder de lijn, elk op één regel.]
 [Eén regel met een aanbod, alleen als je iets kunt klaarzetten: "Zal ik [wat]? Kost jou [tijd]." Zie Een aanbod.]
