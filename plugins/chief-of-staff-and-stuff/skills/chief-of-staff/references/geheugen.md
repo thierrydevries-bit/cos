@@ -93,6 +93,7 @@ Houden:          [afzenders die nooit worden voorgesteld, met de reden, bijv. (l
 Inboxdashboard:  [leeg, of aan met de link; alleen met Relax]
 Gelukt als:      [leeg, of de zin van de gebruiker, met de datum]
 Over mij:        [link naar de pagina of het document Over mij; niet in de lichte opzet]
+Zelfbeeld:       [leeg, gedeeld JJJJ-MM-DD, geen profiel JJJJ-MM-DD (met "open voor: ..." als de gebruiker dat zei), of nee JJJJ-MM-DD. Eén keer gevraagd. Zie Zelfbeeld in kennismaking.md]
 Kennismaking:    [leeg, of: gestart JJJJ-MM-DD, N van 4 blokken klaar, nog te verdiepen: de nummers, bevestigd JJJJ-MM-DD of nog niet. Zie kennismaking.md]
 Spotten:         [leeg, "nu even niet (JJJJ-MM-DD)" met de favorieten erachter, of favorieten met de soort: afzender, evenement (periode) of artiest (alleen live). Op de site heet dit de Ticketradar. Zie stap 10b van weekreview.md]
 Klussen:         [leeg, of de plaats voor een bouwmarkt, en een bouwmarkt als de gebruiker die noemt. Alleen na een ja. Zie klussen.md]
@@ -130,6 +131,7 @@ Ideetjes:        [link, alleen met module Feestdagen]
 Liever nee tegen: [...]
 Ruimte voor: [uit het inrichten, leeg mag]
 Al jaren:    [wat de gebruiker al jaren wil, in eigen woorden; met "klein: [gewoonte], bij [moment]" als dat er is, en "nu even niet (JJJJ-MM-DD)" als de gebruiker dat zegt; leeg mag. De weekreview kijkt er elke week naar. Zie stap 4 en 8c van inrichten.md]
+Gelukt:      [wat van Al jaren is afgevinkt, elk met de datum; leeg mag. Zie de regel Al jaren in weekreview.md]
 
 ## Woordenlijst
 [Namen, merken, leveranciers en adressen die je goed moet schrijven, één per regel. Leeg bij de start, of uit het startpakket.]
@@ -191,6 +193,9 @@ Hoe een tekst namens mij klinkt: [...]
 In een tekst namens mij nooit: [...]
 Wat je nooit doet: [...]
 Waaraan ik merk dat het werkt: [Gelukt als]
+
+## Wat ik over mezelf deelde
+[Leeg, tenzij de gebruiker iets deelde uit een profiel of test. Per stuk: de bron in eigen woorden, de datum, en alleen wat de gebruiker koos te delen. Zie Zelfbeeld in kennismaking.md]
 
 ## Wijzigingen
 [Elke wijziging met datum, één regel.]

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.18.0 · 10 december 2026
+- **Al jaren afvinken.** Eens per maand vraagt de weekreview hoe het staat met wat je al jaren wilt: gelukt, nog bezig, of laat je het los? Gelukt? Dan vink je het af. Het komt met de datum bij Gelukt, en de maand erna vraagt hij of er een volgende wens is. Loslaten mag ook, zonder oordeel.
+- **Zelfbeeld, één keer.** Vanaf je vierde weekreview vraagt hij één keer of je ooit een test of profiel hebt gedaan dat iets van jou laat zien. Delen mag, alleen wat je wilt, en pas na je ja komt het op je pagina Over mij. Hij gebruikt het alleen voor de toon en de voorstellen, en noemt nooit een label of type. Geen profiel? Dan vraagt hij of je dat zou willen en waar je voor openstaat. Nee is nee: dan vraagt hij het niet meer. "Haal het weg" wist het.
+- **Een half uur voor je weekreview.** Bij het blok in je agenda zegt hij erbij: neem er in het begin echt een half uur voor. Later is een kwartier vaak genoeg, en anders heb je gewoon wat ruimte.
+- **Gebruik je de plug-in al?** Alles werkt zoals het werkte. De vraag over zelfbeeld komt vanzelf in een volgende weekreview. Eerder kan ook: zeg "pak zelfbeeld op".
+
 ## 1.17.0 · 10 december 2026
 - **Al jaren.** Bij het inrichten vraagt hij: "Is er iets wat je al jaren wilt doen, maar waar het nooit van komt?" Een fotoboek, een instrument, schrijven. In de afronding maak je het samen klein: wat kun je vanaf vandaag doen, en waar koppel je het aan? Bijvoorbeeld elke goede foto meteen een hartje geven. Overslaan mag.
 - **Een vaste lens in de weekreview.** Elke weekreview houdt je voor wat je al jaren wilt, en wat er deze week mee gebeurde. Zonder oordeel. Is er volgende week een vrij half uur, dan stelt hij voor dat hieraan te geven. Staat er nog niets, dan vraagt hij het eens per maand. "Nu even niet" mag, dan laat hij het vier weken rusten.

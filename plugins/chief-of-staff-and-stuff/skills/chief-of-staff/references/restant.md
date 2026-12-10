@@ -21,6 +21,8 @@ Eén onderdeel uit het inrichten dat nog open is of geparkeerd, met de statussen
 - het blok voor de weekreview, als bij Weekreviewblok niets staat (stap 7 van `inrichten.md`);
 - Al jaren, als die regel nog ontbreekt in het blok Focus (stap 4 en 8c van `inrichten.md`);
 
+Zelfbeeld biedt Restant niet aan: dat vraagt de weekreview één keer (stap 13c van `weekreview.md`). Zegt de gebruiker zelf "pak zelfbeeld op", volg dan Zelfbeeld in `kennismaking.md`.
+
 Niet: routines, modules en tips. Die biedt het verbeterblok van de weekreview aan. Ook niet: de kennismaking. Die heeft een eigen regel in de eerste drie weekreviews (`kennismaking.md`). Biedt het verbeterblok iets ook aan, zoals de agenda-kaart of de doelenronde bij een lege Focus, dan niet hier.
 
 Volgorde: wat aansluit op Ruimte voor eerst, dan de volgorde van de lijst hierboven. Een onderdeel dat je de laatste veertien dagen al aanbood, sla je over. Zo komt een nee niet de week erna terug.
