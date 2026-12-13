@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.18.1 en Relax 0.8.0 · 13 december 2026
+- **Relax 0.8.0: geen voorbeeldnaam meer.** Het dashboard begroet je met je eigen naam. Is die er nog niet, dan staat er alleen de groet, zoals "Goedemorgen". Geen verzonnen naam meer.
+- **Je ziet wat er gebeurt.** Terwijl het dashboard je gegevens leest, staat er een gele balk: klik op **Allow** als Claude om toestemming vraagt. Lukt het lezen niet, dan zegt de balk dat je voorbeeldgegevens ziet, en wat je kunt doen. Geen voorbeeldgegevens meer die op die van jou lijken.
+- **Jij kiest de koppelingen.** Bij het neerzetten vraagt je chief of staff wat er op je dashboard mag: Google Agenda, Outlook, Todoist of niets erbij. Notion zit er altijd in. Microsoft 365 is niet meer nodig. Outlook is nog niet getest met een echt account.
+- **Een extraatje na de onboarding.** Het dashboard komt niet meer aan het eind van het inrichten of op dag 2. Na stap 5 van de onboarding noemt je chief of staff het één keer. Wil je het eerder? Zeg `/dashboard`.
+- **Gebruik je de plug-in al?** Alles werkt zoals het werkte. Heb je al een dashboard en wil je de nieuwe versie? Zeg "zet mijn dashboard opnieuw neer".
+
 ## 1.18.0 · 10 december 2026
 - **Al jaren afvinken.** Eens per maand vraagt de weekreview hoe het staat met wat je al jaren wilt: gelukt, nog bezig, of laat je het los? Gelukt? Dan vink je het af. Het komt met de datum bij Gelukt, en de maand erna vraagt hij of er een volgende wens is. Loslaten mag ook, zonder oordeel.
 - **Zelfbeeld, één keer.** Vanaf je vierde weekreview vraagt hij één keer of je ooit een test of profiel hebt gedaan dat iets van jou laat zien. Delen mag, alleen wat je wilt, en pas na je ja komt het op je pagina Over mij. Hij gebruikt het alleen voor de toon en de voorstellen, en noemt nooit een label of type. Geen profiel? Dan vraagt hij of je dat zou willen en waar je voor openstaat. Nee is nee: dan vraagt hij het niet meer. "Haal het weg" wist het.

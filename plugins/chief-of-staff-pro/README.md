@@ -9,7 +9,7 @@ Een uitbreiding op [Chief of Staff...and stuff](../chief-of-staff-and-stuff/READ
 | Skill `onboarding` | De eerste week na het inrichten. Elke werkdag één stap, met een blok van 30 tot 45 minuten in je agenda: een kwartier voor de les, de resterende tijd om te testen en te finetunen. De lessen zelf volgen nog. De stap staat elke ochtend onderaan je briefing. |
 | Skill `tempo` | Bewaakt je ritme vanuit de agenda: hooguit één regel per dag en één regel in de weekreview. Zeg "zet tempo aan". |
 | Skill `inbox-dashboard` | Een maandelijks dashboard bij de Inboxronde: kerncijfers, wat wacht en het effect over de maanden. Zeg "zet het inboxdashboard aan". |
-| Skill `dashboard` en `/dashboard` | Zet het CoS Dashboard neer in je eigen Claude: één pagina met je dag, wat er open ligt, je koers, je ritme en de tijd die vrijkomt. Het leest live mee met je Notion, je agenda (Google Agenda en Outlook via Microsoft 365, samen als je ze allebei hebt) en eventueel Todoist, en je zet het als app op je computer. Alleen lezen. Zeg `/dashboard`. |
+| Skill `dashboard` en `/dashboard` | Zet het CoS Dashboard neer in je eigen Claude: één pagina met je dag, wat er open ligt, je koers, je ritme en de tijd die vrijkomt. Het leest live mee met je Notion. Bij het neerzetten kies je wat er nog meer bij mag: Google Agenda, Outlook via Microsoft 365 of Todoist, of niets. Je zet het als app op je computer. Alleen lezen. Een extraatje na de onboarding: zeg `/dashboard` wanneer je zin hebt. |
 | Skill `huis-seizoen` | Seintjes voor het huis, met de module Huis en klussen uit de basis: een vorstcheck voor de buitenkraan, onderhoud dat eraan komt, een paspoort dat verloopt, spullen voor het nieuwe seizoen en de grote schoonmaak in april en oktober. Hooguit één regel in de briefing en twee in de weekreview. |
 
 De vijf stappen: het inrichten zelf (alleen of samen), je briefing en één mail, tegen je telefoon praten, je hoofd leegmaken, en je weekreview.
@@ -26,7 +26,7 @@ In Claude Code komt de basis dan vanzelf mee.
 
 ## Gebruiken
 
-Na het inrichten, alleen of in een sessie: zeg "start de onboarding". Aan het eind van `/inrichten` biedt de chief of staff het ook zelf aan. De chief of staff stelt vier blokken voor in je agenda en zet ze erin na je go. Als allerlaatste stap van het inrichten zet hij je dashboard neer. Lukt dat niet meer die dag, dan komt het op dag 2. Daarna staat elke ochtend de stap van vandaag onderaan je briefing.
+Na het inrichten, alleen of in een sessie: zeg "start de onboarding". Aan het eind van `/inrichten` biedt de chief of staff het ook zelf aan. De chief of staff stelt vier blokken voor in je agenda en zet ze erin na je go. Daarna staat elke ochtend de stap van vandaag onderaan je briefing. Na stap 5 noemt hij één keer het dashboard, als extraatje.
 
 ## Gegevens
 

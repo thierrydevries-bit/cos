@@ -208,6 +208,11 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(max-width:900px){.start{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.three,.cats{grid-template-columns:minmax(0,1fr)}.card,.hoofd{padding:18px}.wacht{grid-template-columns:minmax(0,1fr)}.top .stamp,.merk .sub,#mode{display:none}.top{padding-top:8px;padding-bottom:6px;row-gap:4px}.merk .woord{font-size:26px}.hub{width:26px;height:26px}.top button{min-height:36px;padding:0 14px}.menu a{padding:8px 10px}.prio li{grid-template-columns:1.6em minmax(0,1fr) auto;gap:10px}.anker{width:min(100%,320px);padding:28px}}
 @media(prefers-reduced-motion:reduce){.banner{scroll-behavior:auto}}
+.laadbericht,.melding{padding:18px var(--px) 0;background:var(--geel)}
+.laadbericht p,.melding p{margin:0;padding:14px 18px;border-radius:14px;font-size:15px;line-height:1.45;background:#fff;box-shadow:inset 0 0 0 1.5px var(--lijn2)}
+.laadbericht{display:none}
+body.laden .laadbericht{display:block}
+body.laden section.band,body.laden footer{visibility:hidden}
 </style>
 </head>
 <body>
@@ -215,10 +220,13 @@ footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <nav class="menu" aria-label="Naar een blok"><a href="#vandaag">Vandaag</a><a href="#open">Open</a><a href="#koers">Koers</a><a href="#ritme">Ritme</a><a href="#ruimte">Ruimte</a><a href="#probeer">Probeer dit</a><a href="#tools">Tools</a></nav>
   <div class="tools"><span class="chip wit" id="mode">Voorbeelddata</span><span class="chip wit stamp" id="stamp"></span><button type="button" id="ververs">Ververs</button><button type="button" id="install" class="vol" hidden>Installeer als app</button></div></header>
 
+<div class="laadbericht" id="laadbericht" role="status"><div class="in"><p><b>Je dashboard leest je gegevens.</b> Vraagt Claude per koppeling om toestemming? Klik dan op <b>Allow</b>.</p></div></div>
+<div class="melding" id="melding" role="status" hidden><div class="in"><p id="melding-tekst"></p></div></div>
+
 <section class="band geel hero" id="vandaag" aria-labelledby="h-vandaag"><div class="ringen" aria-hidden="true"></div><div class="in">
   <div class="hkop">
     <p class="lbl">Vandaag <span id="datum"></span></p>
-    <h1 id="h-vandaag"><span id="groet">Goedemiddag</span><span id="komma">, </span><em class="a" id="naam">Sanne</em>.</h1>
+    <h1 id="h-vandaag"><span id="groet">Goedemiddag</span><span id="komma" hidden>, </span><em class="a" id="naam"></em>.</h1>
     <p class="lead" id="samenvatting"></p>
   </div>
   <div class="hmeter">
@@ -304,7 +312,7 @@ const SUGGESTIES=[{wat:'Elke dag een half uur lezen',dag:2,van:7,voorbeeld:1},{w
 
 /* ---------- voorbeelddata (verzonnen). Live vervangt loadLive() dit object, met dezelfde vorm. ---------- */
 const DEMO={
-  naam:'Sanne',
+  naam:'',
   agenda:[{s:'06:45',e:'07:30',t:'Hardlopen'},{s:'08:30',e:'09:00',t:'Dagstart en mail'},{s:'09:30',e:'12:00',t:'Workshop AI bij Kroon Installatie'},{s:'12:30',e:'13:15',t:'Lunch met een oud-collega'},{s:'13:30',e:'14:15',t:'Kennismaking De Groene Werkplaats',online:1},{s:'14:30',e:'16:00',t:'Werkblok: offerte Studio Lindeboom'},{s:'16:30',e:'17:30',t:'Eigen sport: zwemmen'},{s:'20:30',e:'22:00',t:'Kick-off nieuw klantproject',online:1}],
   briefing:{punten:['Offerte Studio Lindeboom gaat vandaag de deur uit. Het concept staat klaar, jij kijkt de prijs na','Besluit: start bij Kroon Installatie op maandag? Nog geen antwoord, de check-mail staat als concept','Kennismaking De Groene Werkplaats om 13:30. De voorbereiding staat onder de briefing','Tussendoor: antwoord aan een collega-ondernemer, het concept staat klaar','Nee-voorstel: de tweede workshopaanvraag in december, de afzegging staat klaar','Wacht: drie mensen, bevestiging di 8 dec, keuze do 10 dec en intake vr 4 dec','Kandidaten: twee mensen voor een pilot, follow-up deze week','Gesprekken: twee opnames verwerkt, drie toezeggingen te controleren','Lijkt afgehandeld: twee vragen zijn al beantwoord']},
   open:{
@@ -577,7 +585,7 @@ function render(D,live){
   $('kpis').innerHTML=[[IC.agenda,'#2848c9',ag.length,'afspraken',''],[IC.aanjou,'#2a0e2c',D.open.mij.length,'aan jou',''],[IC.wacht,'#74307a',D.open.wacht.length,'je wacht op',''],[IC.vrij,'#ffd23f',D.mis?.cal?'–':uur(vrij/60)+' u','nog vrij vandaag','vrij']].map(([i,k,b,s,c])=>`<div class="kpi ${c}">${ico(i,k)}<div><b>${esc(b)}</b><span class="lab">${esc(s)}</span></div></div>`).join('');
   $('dagstart').innerHTML=`<div class="head"><h4>Je dagstart</h4><small>uit je ochtendbriefing</small></div>${D.briefing.punten.length?`<ol>${D.briefing.punten.slice(0,3).map(p=>`<li>${esc(p)}</li>`).join('')}</ol>${D.briefing.punten.length>3?`<p class="dag" style="margin-top:14px">Verder</p><ul class="overig">${D.briefing.punten.slice(3).map(p=>`<li>${esc(p)}</li>`).join('')}</ul>`:''}`:'<p class="note">Nog geen dagstart gelogd.</p>'}`;
   const L=min('08:00'),R=min('18:00'),pc=m=>Math.max(0,Math.min(100,(m-L)/(R-L)*100));
-  $('b-vandaag').innerHTML=D.mis?.cal?ph('Je dag','Koppel Google Agenda, of Microsoft 365 voor Outlook, in Claude (Customize, dan Connectors). Dan zie je hier je afspraken en je vrije blokken.'):`<div class="head"><h3>Je dag</h3><small>8:00 tot 18:00</small></div>
+  $('b-vandaag').innerHTML=D.mis?.cal?ph('Je dag','Er is geen agenda gekoppeld aan dit dashboard. Wil je hier je afspraken en vrije blokken zien? Zeg tegen je chief of staff: "zet mijn dashboard opnieuw neer, met mijn agenda".'):`<div class="head"><h3>Je dag</h3><small>8:00 tot 18:00</small></div>
     <div class="ruler" aria-hidden="true">${ag.map(e=>`<div class="blk ${e.ander||e.vrij?'lt':''}" style="left:${pc(min(e.s))}%;width:${pc(min(e.e))-pc(min(e.s))}%"></div>`).join('')}${NU>L&&NU<R?`<div class="now" style="left:${pc(NU)}%"></div>`:''}</div>
     <div class="hours" aria-hidden="true"><span>8</span><span>10</span><span>12</span><span>14</span><span>16</span><span>18</span></div>
     ${ag.length?`<ul class="agenda" style="margin-top:8px">${ag.map(e=>`<li class="${min(e.e)<NU?'past':''} ${e.ander||e.vrij?'free':''}"><div class="t">${esc(e.s)}</div><div class="ttl">${esc(e.t)}</div><div class="meta">${e.online?'<span class="chip">online</span>':''}${e.ander?'<span class="chip">van '+esc(e.ander)+'</span>':''}<span>tot ${esc(e.e)}</span></div></li>`).join('')}</ul>`:'<p class="note">Niets in je agenda vandaag. Ruimte.</p>'}`;
@@ -626,9 +634,16 @@ function render(D,live){
   $('bron').textContent=live?'Live uit je eigen koppelingen.':'De gegevens op deze pagina zijn verzonnen, als voorbeeld.';
 }
 
+/* opstarten: binnen Claude eerst je eigen gegevens lezen. Voorbeelddata alleen als dat niet lukt, en dan met een melding waarom. */
+const IN_CLAUDE=!!window.claude?.use;
+const meld=t=>{$('melding-tekst').innerHTML=t||'';$('melding').hidden=!t};
+const voorbeeld=reden=>{render(DEMO,false);meld(reden)};
 render(DEMO,false);
-const laad=vers=>{$('stamp').textContent='Koppelingen lezen…';return loadLive(vers).then(d=>{if(d)render(d,true);else $('stamp').textContent=''}).catch(e=>{$('stamp').textContent='';console.log(e)})};
-laad(false);
+if(IN_CLAUDE){document.body.classList.add('laden');$('mode').textContent='Laden'}else meld('<b>Dit zijn voorbeeldgegevens.</b> Je eigen dashboard zie je als je deze pagina in Claude opent.');
+const laad=vers=>{$('stamp').textContent='Koppelingen lezen…';return loadLive(vers).then(d=>{document.body.classList.remove('laden');
+    if(d){render(d,true);meld('')}else{$('stamp').textContent='';voorbeeld('<b>Dit zijn voorbeeldgegevens.</b> Je eigen gegevens lezen lukte nog niet. Klik op <b>Allow</b> als Claude om toestemming vraagt, en daarna op <b>Ververs</b>. Blijft het zo? Zeg tegen je chief of staff: "mijn dashboard toont voorbeeldgegevens".')}})
+  .catch(e=>{document.body.classList.remove('laden');$('stamp').textContent='';voorbeeld('<b>Dit zijn voorbeeldgegevens.</b> Er ging iets mis bij het lezen. Klik op <b>Ververs</b> om het opnieuw te proberen.');console.log(e)})};
+if(IN_CLAUDE)laad(false);
 $('ververs').onclick=()=>laad(true);
 
 /* band met ruimtes: staat stil, pijlen om te bladeren, Afspelen op verzoek */

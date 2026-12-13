@@ -41,7 +41,7 @@ Elk punt op een eigen regel, het belangrijkste eerst. In een weekreview beginnen
 
 ## Koppelingen van de pagina
 
-desktop, user (profile), en mcp: Notion (notion-search, notion-fetch, notion-query-data-sources), Google Calendar (list_events), Microsoft 365 (outlook_calendar_search), Todoist (find-tasks-by-date). Dezelfde lijst staat in `plugins/chief-of-staff-pro/skills/dashboard/SKILL.md`.
+desktop, user (profile), en mcp: Notion (notion-search, notion-fetch, notion-query-data-sources), Google Calendar (list_events), Microsoft 365 (outlook_calendar_search), Todoist (find-tasks-by-date). Dezelfde lijst staat in `plugins/chief-of-staff-pro/skills/dashboard/SKILL.md`. Notion gaat altijd mee; Google Calendar, Microsoft 365 en Todoist alleen als de gebruiker ze bij het neerzetten kiest. Een koppeling die niet meegaat, geeft de pagina een lege plek met uitleg, geen fout.
 
 ## Bron en bouwen
 
