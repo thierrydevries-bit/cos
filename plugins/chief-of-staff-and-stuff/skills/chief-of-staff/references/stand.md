@@ -68,7 +68,7 @@ In een geplande run werk je alleen een pagina bij die in de Instellingen staat. 
 ## Regels
 
 - De pagina is om te delen. Geen bedragen, geen inhoud uit mail of registers, geen namen van mensen of organisaties, behalve de gebruiker. Ook geen namen van agenda's.
-- Uit de Spelregels noem je alleen de veldnaam en de status, nooit wat er staat, behalve de zin bij Gelukt als. Dat geldt zeker voor Niet openen, Alleen kop, Zonder onderwerp, Focus en Ruimte voor. Van de pagina Over mij noem je alleen de stand, nooit wat er staat.
+- Uit de Spelregels noem je alleen de veldnaam en de status, nooit wat er staat, behalve de zin bij Gelukt als. Dat geldt zeker voor Niet openen, Alleen kop, Zonder onderwerp, Focus en Ruimte voor. Van de pagina Over mij noem je alleen de stand, nooit wat er staat. Van het jaarplan noem je niets, ook niet dat het er is.
 - Uit de registers neem je alleen aantallen. Uit de Parkeerplaats alleen onderdelen van de inrichting.
 - Vaste blokken noem je op soort: "werkblok", "klant" of "privé". Niets over gezondheid of hoe het met iemand gaat.
 - De pagina is privé tot de gebruiker hem deelt. Zeg dat bij het opleveren, en zeg dat wie de link heeft ook latere updates ziet. Een eigen privépagina maken is geen publiceren. Delen doet de gebruiker.

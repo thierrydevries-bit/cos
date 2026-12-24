@@ -38,3 +38,5 @@ Meer uitleg: [plugins/chief-of-staff-and-stuff/README.md](plugins/chief-of-staff
 ## Licentie
 
 [CC BY-NC 4.0](LICENSE): gebruiken in je eigen werk mag, ook als ondernemer. Doorverkopen of als betaalde dienst aanbieden niet. Gemaakt door [Thierry de Vries](https://thierrydevries.nl).
+
+Het jaarplan (`/jaarplan`) is geïnspireerd op het jaarplan van Ernst-Jan Pfauth, uit zijn boek *Intentioneel leven*. Meer weten? [intentioneelleven.nl](https://intentioneelleven.nl). Bron en licentie: [BRONNEN.md](plugins/chief-of-staff-and-stuff/BRONNEN.md).

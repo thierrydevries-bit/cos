@@ -12,7 +12,7 @@ Gebruik in alle drie precies de namen en velden hieronder: de andere bestanden v
 
 ## Notion
 
-Zeven onderdelen, onder één pagina "Chief of staff": de pagina's Spelregels en Over mij en de databases Toezeggingen, Projecten, Briefinglog, Parkeerplaats en Afmeldlog. Met de module Gespreksopnames ook Gesprekken. Met de module Feestdagen ook Cadeaus en wensen, en een pagina "Ideetjes" met daaronder een pagina per persoon. Met de module Huis en klussen ook Huis en onderhoud.
+Zeven onderdelen, onder één pagina "Chief of staff": de pagina's Spelregels en Over mij en de databases Toezeggingen, Projecten, Briefinglog, Parkeerplaats en Afmeldlog. Met de module Gespreksopnames ook Gesprekken. Met een jaarplan ook een pagina "Chief of staff · Jaarplan [jaar]". Met de module Feestdagen ook Cadeaus en wensen, en een pagina "Ideetjes" met daaronder een pagina per persoon. Met de module Huis en klussen ook Huis en onderhoud.
 
 ## Google Drive
 
@@ -21,6 +21,7 @@ Een map "Chief of staff" in Drive, met:
 - een Google-document **"Chief of staff · Spelregels"**, met dezelfde inhoud als de Spelregels hieronder;
 - een Google-document **"Chief of staff · Over mij"**, met de opbouw van Over mij hieronder;
 - een Google-spreadsheet **"Chief of staff · Registers"**, met een tabblad per register: Toezeggingen, Projecten, Briefinglog, Parkeerplaats en Afmeldlog (Gesprekken, Cadeaus en wensen en Huis en onderhoud alleen met die module);
+- met een jaarplan: een document **"Chief of staff · Jaarplan [jaar]"**, met de opbouw van Jaarplan hieronder;
 - met de module Feestdagen: een document **"Chief of staff · Ideetjes"**, met een kop per persoon.
 
 Per tabblad:
@@ -47,6 +48,7 @@ Voor wie snel wil beginnen. Er is geen Notion en geen Drive nodig.
 - **Ritme:** raad seintjes en de avondafsluiting af. Zonder log weet je niet wat je al meldde.
 - **Feestdagen:** werkt niet zonder geheugen. Zeg dat, en bied aan het geheugen in te richten.
 - **Huis en klussen:** een klus nu werkt (`klussen.md`). Het register Huis en onderhoud en Waar ligt wat werken niet zonder geheugen. Zeg dat, en bied aan het geheugen in te richten.
+- **Jaarplan:** `/jaarplan` werkt, maar je bewaart niets. De gebruiker krijgt het plan als tekst (`jaarplan.md`).
 - **Uitbreiden:** zegt de gebruiker "richt mijn geheugen in", volg dan `inrichten.md` vanaf stap 5, met Notion of Google Drive. Die stap controleert eerst de koppelingen.
 
 ## Spelregels
@@ -95,6 +97,7 @@ Gelukt als:      [leeg, of de zin van de gebruiker, met de datum]
 Over mij:        [link naar de pagina of het document Over mij; niet in de lichte opzet]
 Zelfbeeld:       [leeg, gedeeld JJJJ-MM-DD, geen profiel JJJJ-MM-DD (met "open voor: ..." als de gebruiker dat zei), of nee JJJJ-MM-DD. Eén keer gevraagd. Zie Zelfbeeld in kennismaking.md]
 Kennismaking:    [leeg, of: gestart JJJJ-MM-DD, N van 4 blokken klaar, nog te verdiepen: de nummers, bevestigd JJJJ-MM-DD of nog niet. Zie kennismaking.md]
+Jaarplan:        [leeg, gevraagd JJJJ-MM-DD, later: JJJJ-MM, gepland JJJJ-MM-DD, bezig met de stap, de link met het eerste kwartaal en het kwartaalmoment, of nee JJJJ-MM-DD. Zie jaarplan.md]
 Spotten:         [leeg, "nu even niet (JJJJ-MM-DD)" met de favorieten erachter, of favorieten met de soort: afzender, evenement (periode) of artiest (alleen live). Op de site heet dit de Ticketradar. Zie stap 10b van weekreview.md]
 Klussen:         [leeg, of de plaats voor een bouwmarkt, en een bouwmarkt als de gebruiker die noemt. Alleen na een ja. Zie klussen.md]
 Huis:            [alleen met module Huis en klussen: link naar Huis en onderhoud; buitenkraan ja of nee; inrichten klaar, of "inrichten bezig" met wat al gedaan is; met Relax eventueel andere maanden voor de grote schoonmaak dan april en oktober. Zie huis.md]
@@ -205,6 +208,47 @@ Waaraan ik merk dat het werkt: [Gelukt als]
 - Geen gezondheid, geen privé-inkomen, spaargeld of schulden, geen gevoelige details over anderen.
 - De pagina is privé. De inhoud komt niet op de pagina van de stand en niet in een bericht aan een ander.
 - In een geplande run lees je de pagina alleen. Je wijzigt hem alleen in een gesprek, op het woord van de gebruiker.
+
+## Jaarplan
+
+Alleen als de gebruiker een jaarplan maakt (`jaarplan.md`). In Notion een pagina onder "Chief of staff", in Google Drive een document. Titel: "Chief of staff · Jaarplan [jaar]". Een blok zonder inhoud laat je weg.
+
+```
+> Het jaarplan van [naam], gemaakt op [datum]. Terugblik op [periode]. In de woorden van [naam]. Alleen [naam] wijzigt dit, of de chief of staff na een ja.
+
+## Wat ik meeneem
+[Eén of twee zinnen.]
+
+## Doelen
+[JJJJ-KN]
+- [doel] | wanneer: [dag en tijd, of vast moment] | gelukt als: [...] | komt uit: [...] | weekreview: [ja of nee, alleen bij gezondheid]
+[De drie kwartalen erna, elk als schets: wat vaststaat, en één wens.]
+[Na elk kwartaalmoment: per doel gelukt, deels of losgelaten, met de datum.]
+
+## Mijn weekvragen
+1. [...]
+
+## Terugblik
+Gaf energie: [...]
+Kostte energie: [...]
+Vaker: [...]
+Uit de weg: [wat, en hoe]
+
+## Mijn rollen
+[Rol]: Ik ben [...]. Anders: [...]
+
+## Wat klopte in de spiegel
+[Alleen punten waar de gebruiker ja op zei.]
+
+## Volhouden
+Ik deel dit met: [...], op [datum]
+Kwartaalmoment: [datum]
+
+Geïnspireerd op het jaarplan van Ernst-Jan Pfauth, uit zijn boek Intentioneel leven. Meer weten? https://intentioneelleven.nl
+```
+
+- De pagina is privé. Alleen de doelen in de Focus gaan naar de briefing. De rest blijft hier (zie Privacy in `jaarplan.md`).
+- In een geplande run lees je de pagina alleen, en alleen Doelen en Mijn weekvragen.
 
 ## Register "Toezeggingen"
 

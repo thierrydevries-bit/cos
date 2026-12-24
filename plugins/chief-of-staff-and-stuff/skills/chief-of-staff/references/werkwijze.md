@@ -71,7 +71,7 @@ Elke lijst heeft één taak:
 
 - **Elke dag:** de briefing laat zien wat vandaag telt. Het maximum staat in `briefing-format.md`.
 - **Elke week:** de weekreview in drie blokken, Leeg maken, Bijwerken en Vooruit kijken (zie `weekreview.md`). Dat is het moment waarop het systeem weer klopt.
-- **Elke vier weken en elk kwartaal:** één vraag in de weekreview over de Focus, en per kwartaal over waar de gebruiker over een à twee jaar wil staan. Wanneer precies staat in `weekreview.md`. Alleen op het woord van de gebruiker aanpassen. Geen extra lijst.
+- **Elke vier weken en elk kwartaal:** één vraag in de weekreview over de Focus, en per kwartaal over waar de gebruiker over een à twee jaar wil staan. Wanneer precies staat in `weekreview.md`. Loopt er een jaarplan, dan komt het kwartaalmoment in de plaats van de kwartaalvraag (`jaarplan.md`). Alleen op het woord van de gebruiker aanpassen. Geen extra lijst.
 
 ## 5. Doen: kiezen in het moment
 
