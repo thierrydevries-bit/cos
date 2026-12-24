@@ -245,15 +245,16 @@ Volg De startserie in `kennismaking.md`, tot het stoppunt. Vraag alleen wat nog 
 
 ## 8c. Afronding
 
-Een korte afronding. Wat een antwoord vraagt, stel je een voor een: eerst de agenda, dan Al jaren, dan de proefrun. De rest past in hooguit acht regels.
+Een korte afronding. Wat een antwoord vraagt, stel je een voor een: eerst de agenda, dan Al jaren, dan het jaarplan, dan de proefrun. De rest past in hooguit acht regels.
 
 - wat er klaarstaat, met de link naar "Chief of staff" (in de lichte opzet: het blok Spelregels om te plakken);
 - welke `[CHECK]`-punten de gebruiker nog kan nalopen in het blok Instellingen in je Spelregels;
 - één regel over de agenda: "Zo lees ik je agenda: hard is [voorbeelden van vandaag], flexibel is [voorbeelden van vandaag], 15 minuten ruimte. Klopt dat?" Vul het blok Agenda aan op het woord van de gebruiker. Staat er nog geen `vast: ... vrij` achter Hard, vraag daarna één keer: "Zijn er vaste tijden die vrij blijven, ook als ze niet in je agenda staan? Bijvoorbeeld doordeweeks 19:00 tot 21:00." Zet een antwoord achter Hard als `vast: [dagen en tijden] vrij`, zonder reden. Geen antwoord of nee: zet niets (zie `agenda.md`, Leeg is niet vrij);
 - **Al jaren klein maken,** alleen als er iets bij Al jaren staat. Vraag: "Je wilt al jaren [Al jaren]. Wat is het kleinste wat je vanaf vandaag kunt doen, zonder dat het extra tijd kost?" Blijft het stil, geef dan één voorbeeld dat erbij past: bij een fotoboek elke goede foto meteen een hartje geven, bij schrijven elke avond één zin in je notities. Vraag daarna: "Waar koppel je het aan? Iets wat je al elke dag of week doet, zoals de koffie, de trein of het wandelen met de hond." Zet het antwoord achter Al jaren: `klein: [gewoonte], bij [moment]`. Geen antwoord: laat het zo. Je coacht niet. Zeg erbij: "Komt er ruimte vrij in je agenda, dan stel ik in de weekreview voor om die hieraan te geven.";
+- **Het jaarplan,** alleen met Notion of Google Drive. Eén klikvraag: "Eén keer per jaar rustig kijken wat je energie gaf en wat je anders wilt. Is dat iets waar je ruimte voor wilt maken?" Met opties: ja, plan een uur · later, vraag het me in de weekreview · nee. Je maakt het plan hier niet. Bij ja: zoek een vrij uur vanaf de derde week na vandaag (zie `agenda.md`), stel dag en tijd voor en sluit af met "Geef me een go." Na een go zet je het blok zoals bij b onder In de weekreview in `jaarplan.md`, met `gepland` en de datum bij Jaarplan in de Instellingen. Bij later of overslaan: laat Jaarplan leeg, dan komt de vraag vanzelf in de weekreview. Bij nee: zet `nee` met de datum. Staat er al iets bij Jaarplan, sla de vraag dan over;
 - staat er nog niets bij Weekreviewblok, omdat stap 7 werd overgeslagen, vraag het blok voor de weekreview dan hier één keer (zie stap 7);
 - alleen met Notion of Google Drive: "Zet de Claude-app op je telefoon. Onderweg tik je op de microfoon van je toetsenbord en zeg je: noteer, gevolgd door wat je kwijt wilt.";
-- "Later, als je wilt: je hoofd leegmaken, je doelen uitwerken (/doelen), je schrijfstijl als de scan is overgeslagen (/mijn-stem), modules zoals Feestdagen of Fit & mindful, en seintjes overdag. Ik bied ze een voor een aan in de weekreview.";
+- "Later, als je wilt: je hoofd leegmaken, je doelen uitwerken (/doelen), rustig naar je jaar kijken (/jaarplan), je schrijfstijl als de scan is overgeslagen (/mijn-stem), modules zoals Feestdagen of Fit & mindful, en seintjes overdag. Ik bied ze een voor een aan in de weekreview.";
 - "Reageer de komende twee weken op elke briefing, ook als hij goed is. Daar leer ik van.";
 - alleen met Notion of Google Drive: "Wil je zien wat ik van je weet? Open een nieuw gesprek en zeg: ken je mij.";
 - alleen met Notion of Google Drive, wanneer het volgende blok komt: "In je eerste weekreview vraag ik of je verder wilt met de kennismaking. Eerder kan ook: typ /kennismaking.";
@@ -276,6 +277,8 @@ Deze stappen zaten vroeger in het inrichten. Nu biedt het verbeterblok van de we
 **Startvulling.** Alleen met Notion of Google Drive. Lees de verzonden mail van de laatste 14 dagen. Zet toezeggingen die nog open lijken in Toezeggingen, met *Bevestigd* uit en bronlink. Hooguit 10, de nieuwste eerst. Volg Niet openen en Alleen kop: mail aan of van een Alleen kop-afzender krijgt geen citaat en geen inhoud, alleen een korte omschrijving in je eigen woorden, op basis van het onderwerp. Kun je het niet zeggen zonder de inhoud, sla het dan over. Mail onder Zonder onderwerp sla je altijd over.
 
 **Doelen.** Zie `doelen.md`.
+
+**Jaarplan.** Zie `jaarplan.md`. Dit loopt niet via het verbeterblok, maar via de regel Jaarplan in de weekreview.
 
 **Hoofd leegmaken.** Alleen met Notion of Google Drive. Volg Hoofd leegmaken in `werkwijze.md`.
 

@@ -6,13 +6,14 @@ Een chief of staff zonder doelen kan alleen reageren op wat binnenkomt. Met de d
 
 - **Op verzoek:** `/doelen`, "mijn doelen", "doelen bijstellen", "nieuw kwartaal".
 - **In de weekreview:** het verbeterblok biedt hem aan als een routine die tijd vraagt (zie `weekreview.md`).
-- **Nieuw kwartaal:** de weekreview vraagt of de Focus nog klopt. Bij een nee bied je deze ronde aan.
+- **Nieuw kwartaal:** de weekreview vraagt of de Focus nog klopt. Bij een nee bied je deze ronde aan. Loopt er een jaarplan, dan komt het kwartaalmoment ervoor in de plaats (`jaarplan.md`).
 
 Altijd in een gesprek, nooit in een geplande run.
 
 ## Hoe
 
 - Lees eerst de pagina Over mij, als die er is (`kennismaking.md`). Wat daar al staat, vraag je niet opnieuw: laat het in één regel zien en vraag of het nog klopt. De kennismaking gaat over wie de gebruiker is en hoe hij werkt. De doelenronde gaat over waar hij heen wil.
+- **Loopt er een jaarplan** (zie de regel Jaarplan in de Instellingen), begin dan met de doelen van dit kwartaal: laat ze zien en vraag of ze nog kloppen. Wijzigt er een, pas dan na het akkoord ook de doelen op die pagina aan. Dit blijft de korte ronde over werk en week. Wil iemand naar het hele jaar kijken, wijs dan op `/jaarplan`.
 - Vier rondes van twee of drie vragen. Eén ronde per bericht, zodat inspreken makkelijk blijft.
 - Na elke ronde hooguit twee regels: "Wat ik hoor: ... Klopt dat?" Pas daarna de volgende ronde.
 - Gebruik de woorden van de gebruiker. Verzin geen getallen. Weet iemand iets niet, zet dan `[AANVULLEN]` en ga door.

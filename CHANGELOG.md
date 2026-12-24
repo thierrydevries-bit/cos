@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.19.0 · 24 december 2026
+- **Jaarplan.** Typ `/jaarplan` en kijk rustig naar je jaar: wat gaf energie, wat niet, en wat wil je anders? Je kiest een kwartier, een uur of een dagdeel. Jij schrijft, hij stelt de vragen, een voor een. Pas daarna zegt hij wat hem opvalt. Je eindigt met hooguit drie doelen voor dit kwartaal, elk met een vast moment in je week.
+- **Op elk moment in het jaar.** Het hoeft niet rond oud en nieuw. Stoppen kan altijd: bewaar je na elke stap, dan gaat hij later verder waar je was.
+- **In je weekreview.** Heb je nog geen plan, dan nodigt hij je uit: nu, een uur plannen, later of nee. Bij later noem je een maand. Nee is nee. Heb je een plan, dan zie je elke week één doel naast je agenda, en één van je eigen vragen. Met "hele check-in" krijg je ze allemaal.
+- **Elk kwartaal een half uur.** In de eerste weekreview van een kwartaal stelt hij voor om je doelen na te lopen en opnieuw te kiezen. Dat komt in de plaats van de vraag waar je over een à twee jaar wilt staan.
+- **Bij het inrichten** vraagt hij één keer of je hier ruimte voor wilt maken. Ja? Dan stelt hij een uur voor, vanaf je derde week.
+- **Privé.** Je ziet de tekst eerst en hij bewaart pas na je ja, op een eigen pagina. Je briefing gebruikt alleen de doelen die je in je Focus zet. "Haal het weg" maakt de pagina leeg.
+- **Bron.** Geïnspireerd op het jaarplan van Ernst-Jan Pfauth, uit zijn boek *Intentioneel leven*. Meer weten? [intentioneelleven.nl](https://intentioneelleven.nl). Zie ook `BRONNEN.md`.
+- **Gebruik je de plug-in al?** Alles werkt zoals het werkte. Vanaf je vijfde weekreview komt de uitnodiging vanzelf. Eerder kan ook: typ `/jaarplan`.
+
 ## 1.18.0 · 10 december 2026
 - **Al jaren afvinken.** Eens per maand vraagt de weekreview hoe het staat met wat je al jaren wilt: gelukt, nog bezig, of laat je het los? Gelukt? Dan vink je het af. Het komt met de datum bij Gelukt, en de maand erna vraagt hij of er een volgende wens is. Loslaten mag ook, zonder oordeel.
 - **Zelfbeeld, één keer.** Vanaf je vierde weekreview vraagt hij één keer of je ooit een test of profiel hebt gedaan dat iets van jou laat zien. Delen mag, alleen wat je wilt, en pas na je ja komt het op je pagina Over mij. Hij gebruikt het alleen voor de toon en de voorstellen, en noemt nooit een label of type. Geen profiel? Dan vraagt hij of je dat zou willen en waar je voor openstaat. Nee is nee: dan vraagt hij het niet meer. "Haal het weg" wist het.
